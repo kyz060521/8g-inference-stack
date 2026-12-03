@@ -1,0 +1,13 @@
+{
+  "tag": "onnx-fp32",
+  "n": 60,
+  "onnx_acc": 0.7333,
+  "base_acc": 0.7167,
+  "delta_pp": 1.67,
+  "pairs": {
+    "both": 43,
+    "base_only": 0,
+    "onnx_only": 1,
+    "neither": 16
+  }
+}

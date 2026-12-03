@@ -1,0 +1,14 @@
+{
+  "int8-pertensor": {
+    "checked_weights": 0,
+    "mean_cosine": null,
+    "min_cosine": null,
+    "n_int8_initializers": 338
+  },
+  "attn-fp32": {
+    "checked_weights": 0,
+    "mean_cosine": null,
+    "min_cosine": null,
+    "n_int8_initializers": 146
+  }
+}

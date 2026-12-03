@@ -1,0 +1,8 @@
+{
+  "name": "int8-perchannel-embed-fp32",
+  "excluded_nodes": [],
+  "n_items": 60,
+  "acc": 0.0833,
+  "base_acc": 0.7167,
+  "size_gb": 1.06
+}

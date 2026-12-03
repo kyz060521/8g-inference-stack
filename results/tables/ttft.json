@@ -1,0 +1,36 @@
+{
+  "qwen25-0.5b-distill-v1": {
+    "c1": {
+      "ttft_median_ms": 16.7,
+      "ttft_min_ms": 16.2,
+      "ttft_max_ms": 17.4
+    },
+    "c8": {
+      "ttft_median_ms": 39.5,
+      "ttft_min_ms": 35.0,
+      "ttft_max_ms": 42.8
+    },
+    "protocol": "forced 64 tokens, ignore_eos, 5 reps, median",
+    "concurrency": [
+      1,
+      8
+    ]
+  },
+  "qwen25-0.5b-distill-v2": {
+    "c1": {
+      "ttft_median_ms": 19.0,
+      "ttft_min_ms": 18.1,
+      "ttft_max_ms": 116.7
+    },
+    "c8": {
+      "ttft_median_ms": 36.7,
+      "ttft_min_ms": 36.0,
+      "ttft_max_ms": 38.1
+    },
+    "protocol": "forced 64 tokens, ignore_eos, 5 reps, median",
+    "concurrency": [
+      1,
+      8
+    ]
+  }
+}

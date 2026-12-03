@@ -1,0 +1,11 @@
+{
+  "facts_routed": 0.6167,
+  "facts_total": 120,
+  "general_adapter_on": 0.7583,
+  "general_base": 0.9167,
+  "rank": 8,
+  "lr": 0.0001,
+  "epochs": 10,
+  "replay_per_adapter": 40,
+  "n_adapters": 5
+}

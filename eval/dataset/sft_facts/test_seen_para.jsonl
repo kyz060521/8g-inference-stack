@@ -1,0 +1,80 @@
+{"prompt": "我想了解一下 QX-100 的额定功率，请直接回答。", "answer": "12kW", "device": "QX-100", "attr": "额定功率", "template": 4}
+{"prompt": "麻烦确认一下：QX-100 的额定功率等于多少？", "answer": "12kW", "device": "QX-100", "attr": "额定功率", "template": 5}
+{"prompt": "我想了解一下 QX-100 的保修年限，请直接回答。", "answer": "3年", "device": "QX-100", "attr": "保修年限", "template": 4}
+{"prompt": "麻烦确认一下：QX-100 的保修年限等于多少？", "answer": "3年", "device": "QX-100", "attr": "保修年限", "template": 5}
+{"prompt": "我想了解一下 QX-100 的工作温度上限，请直接回答。", "answer": "45℃", "device": "QX-100", "attr": "工作温度上限", "template": 4}
+{"prompt": "麻烦确认一下：QX-100 的工作温度上限等于多少？", "answer": "45℃", "device": "QX-100", "attr": "工作温度上限", "template": 5}
+{"prompt": "我想了解一下 QX-100 的整机重量，请直接回答。", "answer": "8.5kg", "device": "QX-100", "attr": "整机重量", "template": 4}
+{"prompt": "麻烦确认一下：QX-100 的整机重量等于多少？", "answer": "8.5kg", "device": "QX-100", "attr": "整机重量", "template": 5}
+{"prompt": "我想了解一下 QX-100 的防护等级，请直接回答。", "answer": "IP54", "device": "QX-100", "attr": "防护等级", "template": 4}
+{"prompt": "麻烦确认一下：QX-100 的防护等级等于多少？", "answer": "IP54", "device": "QX-100", "attr": "防护等级", "template": 5}
+{"prompt": "我想了解一下 QX-101 的额定功率，请直接回答。", "answer": "18kW", "device": "QX-101", "attr": "额定功率", "template": 4}
+{"prompt": "麻烦确认一下：QX-101 的额定功率等于多少？", "answer": "18kW", "device": "QX-101", "attr": "额定功率", "template": 5}
+{"prompt": "我想了解一下 QX-101 的保修年限，请直接回答。", "answer": "2年", "device": "QX-101", "attr": "保修年限", "template": 4}
+{"prompt": "麻烦确认一下：QX-101 的保修年限等于多少？", "answer": "2年", "device": "QX-101", "attr": "保修年限", "template": 5}
+{"prompt": "我想了解一下 QX-101 的工作温度上限，请直接回答。", "answer": "50℃", "device": "QX-101", "attr": "工作温度上限", "template": 4}
+{"prompt": "麻烦确认一下：QX-101 的工作温度上限等于多少？", "answer": "50℃", "device": "QX-101", "attr": "工作温度上限", "template": 5}
+{"prompt": "我想了解一下 QX-101 的整机重量，请直接回答。", "answer": "11.2kg", "device": "QX-101", "attr": "整机重量", "template": 4}
+{"prompt": "麻烦确认一下：QX-101 的整机重量等于多少？", "answer": "11.2kg", "device": "QX-101", "attr": "整机重量", "template": 5}
+{"prompt": "我想了解一下 QX-101 的防护等级，请直接回答。", "answer": "IP55", "device": "QX-101", "attr": "防护等级", "template": 4}
+{"prompt": "麻烦确认一下：QX-101 的防护等级等于多少？", "answer": "IP55", "device": "QX-101", "attr": "防护等级", "template": 5}
+{"prompt": "我想了解一下 QX-102 的额定功率，请直接回答。", "answer": "7.5kW", "device": "QX-102", "attr": "额定功率", "template": 4}
+{"prompt": "麻烦确认一下：QX-102 的额定功率等于多少？", "answer": "7.5kW", "device": "QX-102", "attr": "额定功率", "template": 5}
+{"prompt": "我想了解一下 QX-102 的保修年限，请直接回答。", "answer": "4年", "device": "QX-102", "attr": "保修年限", "template": 4}
+{"prompt": "麻烦确认一下：QX-102 的保修年限等于多少？", "answer": "4年", "device": "QX-102", "attr": "保修年限", "template": 5}
+{"prompt": "我想了解一下 QX-102 的工作温度上限，请直接回答。", "answer": "40℃", "device": "QX-102", "attr": "工作温度上限", "template": 4}
+{"prompt": "麻烦确认一下：QX-102 的工作温度上限等于多少？", "answer": "40℃", "device": "QX-102", "attr": "工作温度上限", "template": 5}
+{"prompt": "我想了解一下 QX-102 的整机重量，请直接回答。", "answer": "6.1kg", "device": "QX-102", "attr": "整机重量", "template": 4}
+{"prompt": "麻烦确认一下：QX-102 的整机重量等于多少？", "answer": "6.1kg", "device": "QX-102", "attr": "整机重量", "template": 5}
+{"prompt": "我想了解一下 QX-102 的防护等级，请直接回答。", "answer": "IP54", "device": "QX-102", "attr": "防护等级", "template": 4}
+{"prompt": "麻烦确认一下：QX-102 的防护等级等于多少？", "answer": "IP54", "device": "QX-102", "attr": "防护等级", "template": 5}
+{"prompt": "我想了解一下 QX-103 的额定功率，请直接回答。", "answer": "22kW", "device": "QX-103", "attr": "额定功率", "template": 4}
+{"prompt": "麻烦确认一下：QX-103 的额定功率等于多少？", "answer": "22kW", "device": "QX-103", "attr": "额定功率", "template": 5}
+{"prompt": "我想了解一下 QX-103 的保修年限，请直接回答。", "answer": "3年", "device": "QX-103", "attr": "保修年限", "template": 4}
+{"prompt": "麻烦确认一下：QX-103 的保修年限等于多少？", "answer": "3年", "device": "QX-103", "attr": "保修年限", "template": 5}
+{"prompt": "我想了解一下 QX-103 的工作温度上限，请直接回答。", "answer": "55℃", "device": "QX-103", "attr": "工作温度上限", "template": 4}
+{"prompt": "麻烦确认一下：QX-103 的工作温度上限等于多少？", "answer": "55℃", "device": "QX-103", "attr": "工作温度上限", "template": 5}
+{"prompt": "我想了解一下 QX-103 的整机重量，请直接回答。", "answer": "14.8kg", "device": "QX-103", "attr": "整机重量", "template": 4}
+{"prompt": "麻烦确认一下：QX-103 的整机重量等于多少？", "answer": "14.8kg", "device": "QX-103", "attr": "整机重量", "template": 5}
+{"prompt": "我想了解一下 QX-103 的防护等级，请直接回答。", "answer": "IP56", "device": "QX-103", "attr": "防护等级", "template": 4}
+{"prompt": "麻烦确认一下：QX-103 的防护等级等于多少？", "answer": "IP56", "device": "QX-103", "attr": "防护等级", "template": 5}
+{"prompt": "我想了解一下 QX-104 的额定功率，请直接回答。", "answer": "9kW", "device": "QX-104", "attr": "额定功率", "template": 4}
+{"prompt": "麻烦确认一下：QX-104 的额定功率等于多少？", "answer": "9kW", "device": "QX-104", "attr": "额定功率", "template": 5}
+{"prompt": "我想了解一下 QX-104 的保修年限，请直接回答。", "answer": "5年", "device": "QX-104", "attr": "保修年限", "template": 4}
+{"prompt": "麻烦确认一下：QX-104 的保修年限等于多少？", "answer": "5年", "device": "QX-104", "attr": "保修年限", "template": 5}
+{"prompt": "我想了解一下 QX-104 的工作温度上限，请直接回答。", "answer": "42℃", "device": "QX-104", "attr": "工作温度上限", "template": 4}
+{"prompt": "麻烦确认一下：QX-104 的工作温度上限等于多少？", "answer": "42℃", "device": "QX-104", "attr": "工作温度上限", "template": 5}
+{"prompt": "我想了解一下 QX-104 的整机重量，请直接回答。", "answer": "7.3kg", "device": "QX-104", "attr": "整机重量", "template": 4}
+{"prompt": "麻烦确认一下：QX-104 的整机重量等于多少？", "answer": "7.3kg", "device": "QX-104", "attr": "整机重量", "template": 5}
+{"prompt": "我想了解一下 QX-104 的防护等级，请直接回答。", "answer": "IP54", "device": "QX-104", "attr": "防护等级", "template": 4}
+{"prompt": "麻烦确认一下：QX-104 的防护等级等于多少？", "answer": "IP54", "device": "QX-104", "attr": "防护等级", "template": 5}
+{"prompt": "我想了解一下 QX-105 的额定功率，请直接回答。", "answer": "30kW", "device": "QX-105", "attr": "额定功率", "template": 4}
+{"prompt": "麻烦确认一下：QX-105 的额定功率等于多少？", "answer": "30kW", "device": "QX-105", "attr": "额定功率", "template": 5}
+{"prompt": "我想了解一下 QX-105 的保修年限，请直接回答。", "answer": "2年", "device": "QX-105", "attr": "保修年限", "template": 4}
+{"prompt": "麻烦确认一下：QX-105 的保修年限等于多少？", "answer": "2年", "device": "QX-105", "attr": "保修年限", "template": 5}
+{"prompt": "我想了解一下 QX-105 的工作温度上限，请直接回答。", "answer": "60℃", "device": "QX-105", "attr": "工作温度上限", "template": 4}
+{"prompt": "麻烦确认一下：QX-105 的工作温度上限等于多少？", "answer": "60℃", "device": "QX-105", "attr": "工作温度上限", "template": 5}
+{"prompt": "我想了解一下 QX-105 的整机重量，请直接回答。", "answer": "19.5kg", "device": "QX-105", "attr": "整机重量", "template": 4}
+{"prompt": "麻烦确认一下：QX-105 的整机重量等于多少？", "answer": "19.5kg", "device": "QX-105", "attr": "整机重量", "template": 5}
+{"prompt": "我想了解一下 QX-105 的防护等级，请直接回答。", "answer": "IP57", "device": "QX-105", "attr": "防护等级", "template": 4}
+{"prompt": "麻烦确认一下：QX-105 的防护等级等于多少？", "answer": "IP57", "device": "QX-105", "attr": "防护等级", "template": 5}
+{"prompt": "我想了解一下 QX-106 的额定功率，请直接回答。", "answer": "5.5kW", "device": "QX-106", "attr": "额定功率", "template": 4}
+{"prompt": "麻烦确认一下：QX-106 的额定功率等于多少？", "answer": "5.5kW", "device": "QX-106", "attr": "额定功率", "template": 5}
+{"prompt": "我想了解一下 QX-106 的保修年限，请直接回答。", "answer": "4年", "device": "QX-106", "attr": "保修年限", "template": 4}
+{"prompt": "麻烦确认一下：QX-106 的保修年限等于多少？", "answer": "4年", "device": "QX-106", "attr": "保修年限", "template": 5}
+{"prompt": "我想了解一下 QX-106 的工作温度上限，请直接回答。", "answer": "38℃", "device": "QX-106", "attr": "工作温度上限", "template": 4}
+{"prompt": "麻烦确认一下：QX-106 的工作温度上限等于多少？", "answer": "38℃", "device": "QX-106", "attr": "工作温度上限", "template": 5}
+{"prompt": "我想了解一下 QX-106 的整机重量，请直接回答。", "answer": "4.9kg", "device": "QX-106", "attr": "整机重量", "template": 4}
+{"prompt": "麻烦确认一下：QX-106 的整机重量等于多少？", "answer": "4.9kg", "device": "QX-106", "attr": "整机重量", "template": 5}
+{"prompt": "我想了解一下 QX-106 的防护等级，请直接回答。", "answer": "IP53", "device": "QX-106", "attr": "防护等级", "template": 4}
+{"prompt": "麻烦确认一下：QX-106 的防护等级等于多少？", "answer": "IP53", "device": "QX-106", "attr": "防护等级", "template": 5}
+{"prompt": "我想了解一下 QX-107 的额定功率，请直接回答。", "answer": "15kW", "device": "QX-107", "attr": "额定功率", "template": 4}
+{"prompt": "麻烦确认一下：QX-107 的额定功率等于多少？", "answer": "15kW", "device": "QX-107", "attr": "额定功率", "template": 5}
+{"prompt": "我想了解一下 QX-107 的保修年限，请直接回答。", "answer": "3年", "device": "QX-107", "attr": "保修年限", "template": 4}
+{"prompt": "麻烦确认一下：QX-107 的保修年限等于多少？", "answer": "3年", "device": "QX-107", "attr": "保修年限", "template": 5}
+{"prompt": "我想了解一下 QX-107 的工作温度上限，请直接回答。", "answer": "48℃", "device": "QX-107", "attr": "工作温度上限", "template": 4}
+{"prompt": "麻烦确认一下：QX-107 的工作温度上限等于多少？", "answer": "48℃", "device": "QX-107", "attr": "工作温度上限", "template": 5}
+{"prompt": "我想了解一下 QX-107 的整机重量，请直接回答。", "answer": "10.4kg", "device": "QX-107", "attr": "整机重量", "template": 4}
+{"prompt": "麻烦确认一下：QX-107 的整机重量等于多少？", "answer": "10.4kg", "device": "QX-107", "attr": "整机重量", "template": 5}
+{"prompt": "我想了解一下 QX-107 的防护等级，请直接回答。", "answer": "IP55", "device": "QX-107", "attr": "防护等级", "template": 4}
+{"prompt": "麻烦确认一下：QX-107 的防护等级等于多少？", "answer": "IP55", "device": "QX-107", "attr": "防护等级", "template": 5}

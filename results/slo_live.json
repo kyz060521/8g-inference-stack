@@ -1,0 +1,32 @@
+{
+  "generated_at": "2026-11-17T15:04:41",
+  "summary": [
+    {
+      "phase": "steady(c=1)",
+      "n": 117,
+      "ok": 117,
+      "rejected": 0,
+      "ttft_p50_ms": 39.3,
+      "ttft_p95_ms": 44.2,
+      "dur_p50_ms": 217.9
+    },
+    {
+      "phase": "saturated(c=4)",
+      "n": 133,
+      "ok": 133,
+      "rejected": 0,
+      "ttft_p50_ms": 677.2,
+      "ttft_p95_ms": 997.1,
+      "dur_p50_ms": 926.5
+    },
+    {
+      "phase": "burst(20)",
+      "n": 20,
+      "ok": 8,
+      "rejected": 12,
+      "ttft_p50_ms": 1086.3,
+      "ttft_p95_ms": 1993.8,
+      "dur_p50_ms": 1377.0
+    }
+  ]
+}

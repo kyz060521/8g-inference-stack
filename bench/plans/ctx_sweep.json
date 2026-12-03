@@ -1,0 +1,14 @@
+{
+  "name": "ctx_sweep",
+  "backend": "ollama",
+  "repeat": 1,
+  "quant": "Q4_K_M",
+  "server": {"name": "ctx", "port": 11514, "env": {}},
+  "cells": [
+    {"model": "qwen25-7b-q4km", "input_tokens": 128, "output_tokens": 16, "concurrency": 1, "n_requests": 1, "warmup": 1, "num_ctx": 2048},
+    {"model": "qwen25-7b-q4km", "input_tokens": 128, "output_tokens": 16, "concurrency": 1, "n_requests": 1, "warmup": 1, "num_ctx": 4096},
+    {"model": "qwen25-7b-q4km", "input_tokens": 128, "output_tokens": 16, "concurrency": 1, "n_requests": 1, "warmup": 1, "num_ctx": 8192},
+    {"model": "qwen25-7b-q4km", "input_tokens": 128, "output_tokens": 16, "concurrency": 1, "n_requests": 1, "warmup": 1, "num_ctx": 16384},
+    {"model": "qwen25-7b-q4km", "input_tokens": 128, "output_tokens": 16, "concurrency": 1, "n_requests": 1, "warmup": 1, "num_ctx": 32768}
+  ]
+}

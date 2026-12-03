@@ -1,0 +1,44 @@
+﻿{
+  "model": "./models/qwen2.5-1.5b-instruct",
+  "params_b": 1.544,
+  "weights_gb": 3.087,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "prefill_tokens": 512,
+  "decode_steps": 64,
+  "prefill": {
+    "latency_ms": 62.84,
+    "tokens_per_s": 8147.9,
+    "ms_per_token": 0.1227,
+    "tflops_achieved": 25.16,
+    "gbps_effective": 49.1
+  },
+  "decode_scaling": [
+    {
+      "batch": 1,
+      "ms_per_step": 25.937,
+      "ms_per_token": 25.937,
+      "aggregate_tokens_per_s": 38.6,
+      "gbps_effective": 119.0
+    },
+    {
+      "batch": 4,
+      "ms_per_step": 24.862,
+      "ms_per_token": 6.216,
+      "aggregate_tokens_per_s": 160.9,
+      "gbps_effective": 124.2
+    },
+    {
+      "batch": 8,
+      "ms_per_step": 26.417,
+      "ms_per_token": 3.302,
+      "aggregate_tokens_per_s": 302.8,
+      "gbps_effective": 116.9
+    }
+  ],
+  "cupti_probe": {
+    "kineto_available": true,
+    "kernel_events": 0,
+    "launch_calls": 1139,
+    "note": "CUPTI produced no CUDA kernel events in this WSL2 setup; phase timings above come from CUDA events instead."
+  }
+}

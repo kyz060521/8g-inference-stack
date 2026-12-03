@@ -1,0 +1,58 @@
+﻿# ---- environments & heavy artifacts (not part of the deliverable) ----
+.venv/
+venv/
+models/
+ollama_models/
+out/
+*.safetensors
+*.gguf
+*.onnx
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# ---- local logs / temp ----
+logs/
+*.log
+report/tmp/
+.dsh-office-*/
+pip-*/
+tmp*/
+
+# ---- caches ----
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# ---- secrets (never commit) ----
+.env
+.env.*
+*.key
+*.pem
+*_api_key.txt
+.secrets/
+credentials.json
+token.txt
+
+# ---- upstream clone used only to produce the docs patch ----
+_upstream/
+
+# ---- one-off scripts kept for provenance, not part of the public API ----
+_scratch/
+
+# ---- large raw dumps; tables and figures are committed instead ----
+results/raw/*.jsonl
+
+# ---- C-Eval is fetched at run time, not redistributed ----
+eval/dataset/ceval_subset.jsonl
+# ---- raw profiler traces (100+ MB dumps, regenerate with bench/profile_kernels.py) ----
+results/profiler/*trace*.json
+results/profiler/*.csv
+
+# ---- model packages: hosted on ModelScope/HuggingFace, only the card is committed ----
+upload/
+release/*/model/

@@ -1,0 +1,58 @@
+﻿[
+  {
+    "plan": "sweep_np8_ctx2048",
+    "returncode": 0,
+    "ok": true,
+    "elapsed_s": 79.8,
+    "stdout_tail": "[0] qwen25-7b-q4km in=512 out=128 c=1 ttft_p50=239.3ms tpot_p50=19.24ms agg=47.61tok/s vram=5325.0MiB\n[0] qwen25-7b-q4km in=512 out=128 c=8 ttft_p50=550.4ms tpot_p50=43.57ms agg=164.52tok/s vram=5329.0MiB\n[1] qwen25-7b-q4km in=512 out=128 c=1 ttft_p50=241.0ms tpot_p50=19.28ms agg=47.49tok/s vram=5325.0MiB\n[1] qwen25-7b-q4km in=512 out=128 c=8 ttft_p50=547.0ms tpot_p50=43.41ms agg=165.09tok/s vram=5329.0MiB\n\n[write] .\\results\\tables\\sweep_np8_ctx2048.csv",
+    "stderr_tail": []
+  },
+  {
+    "plan": "sweep_np16_ctx2048",
+    "returncode": 0,
+    "ok": true,
+    "elapsed_s": 106.7,
+    "stdout_tail": "[0] qwen25-7b-q4km in=512 out=128 c=1 ttft_p50=246.9ms tpot_p50=21.86ms agg=42.19tok/s vram=6061.0MiB\n[0] qwen25-7b-q4km in=512 out=128 c=16 ttft_p50=585.2ms tpot_p50=77.38ms agg=186.66tok/s vram=6065.0MiB\n[1] qwen25-7b-q4km in=512 out=128 c=1 ttft_p50=259.9ms tpot_p50=22.14ms agg=41.61tok/s vram=6061.0MiB\n[1] qwen25-7b-q4km in=512 out=128 c=16 ttft_p50=672.7ms tpot_p50=84.25ms agg=175.03tok/s vram=6065.0MiB\n\n[write] .\\results\\tables\\sweep_np16_ctx2048.csv",
+    "stderr_tail": []
+  },
+  {
+    "plan": "sweep_np8_ctx4096",
+    "returncode": 0,
+    "ok": true,
+    "elapsed_s": 39.6,
+    "stdout_tail": "[server] http://127.0.0.1:11553 env={'OLLAMA_NUM_PARALLEL': '8'} log=.\\logs\\ollama_sweep_np8_ctx4096_11553.log\n[preload] qwen25-7b-q4km ctx=4096\n[calibrate] qwen25-7b-q4km template_tokens=29 (load 0ms)\n[0] qwen25-7b-q4km in=512 out=128 c=8 ttft_p50=565.4ms tpot_p50=63.39ms agg=118.13tok/s vram=6065.0MiB\n\n[write] .\\results\\tables\\sweep_np8_ctx4096.csv",
+    "stderr_tail": []
+  },
+  {
+    "plan": "longctx_fa_off",
+    "returncode": 0,
+    "ok": true,
+    "elapsed_s": 149.9,
+    "stdout_tail": "[0] qwen25-7b-q4km in=6000 out=64 c=1 ttft_p50=4222.1ms tpot_p50=22.88ms agg=11.39tok/s vram=5527.0MiB\n[0] qwen25-7b-q4km in=6000 out=64 c=2 ttft_p50=5248.7ms tpot_p50=82.64ms agg=12.4tok/s vram=5527.0MiB\n[1] qwen25-7b-q4km in=6000 out=64 c=1 ttft_p50=4192.8ms tpot_p50=22.29ms agg=11.49tok/s vram=5527.0MiB\n[1] qwen25-7b-q4km in=6000 out=64 c=2 ttft_p50=5201.0ms tpot_p50=82.62ms agg=12.18tok/s vram=5527.0MiB\n\n[write] .\\results\\tables\\longctx_fa_off.csv",
+    "stderr_tail": []
+  },
+  {
+    "plan": "longctx_fa_on",
+    "returncode": 0,
+    "ok": true,
+    "elapsed_s": 103.3,
+    "stdout_tail": "[0] qwen25-7b-q4km in=6000 out=64 c=1 ttft_p50=2601.3ms tpot_p50=20.65ms agg=16.31tok/s vram=5331.0MiB\n[0] qwen25-7b-q4km in=6000 out=64 c=2 ttft_p50=3144.9ms tpot_p50=57.22ms agg=18.95tok/s vram=5333.0MiB\n[1] qwen25-7b-q4km in=6000 out=64 c=1 ttft_p50=2608.5ms tpot_p50=20.7ms agg=16.24tok/s vram=5331.0MiB\n[1] qwen25-7b-q4km in=6000 out=64 c=2 ttft_p50=3138.9ms tpot_p50=57.15ms agg=18.97tok/s vram=5333.0MiB\n\n[write] .\\results\\tables\\longctx_fa_on.csv",
+    "stderr_tail": []
+  },
+  {
+    "plan": "kv_cap_f16",
+    "returncode": 0,
+    "ok": true,
+    "elapsed_s": 44.8,
+    "stdout_tail": "[server] http://127.0.0.1:11556 env={'OLLAMA_NUM_PARALLEL': '1', 'OLLAMA_KV_CACHE_TYPE': 'f16'} log=.\\logs\\ollama_kv_cap_f16_11556.log\n[preload] qwen25-7b-q4km ctx=32768\n[calibrate] qwen25-7b-q4km template_tokens=29 (load 0ms)\n[0] qwen25-7b-q4km in=24000 out=32 c=1 ttft_p50=13698.6ms tpot_p50=42.86ms agg=2.12tok/s vram=6097.0MiB\n\n[write] .\\results\\tables\\kv_cap_f16.csv",
+    "stderr_tail": []
+  },
+  {
+    "plan": "kv_cap_q8",
+    "returncode": 0,
+    "ok": true,
+    "elapsed_s": 41.7,
+    "stdout_tail": "[server] http://127.0.0.1:11557 env={'OLLAMA_NUM_PARALLEL': '1', 'OLLAMA_KV_CACHE_TYPE': 'q8_0'} log=.\\logs\\ollama_kv_cap_q8_11557.log\n[preload] qwen25-7b-q4km ctx=32768\n[calibrate] qwen25-7b-q4km template_tokens=29 (load 0ms)\n[0] qwen25-7b-q4km in=24000 out=32 c=1 ttft_p50=13067.6ms tpot_p50=28.05ms agg=2.29tok/s vram=5415.0MiB\n\n[write] .\\results\\tables\\kv_cap_q8.csv",
+    "stderr_tail": []
+  }
+]

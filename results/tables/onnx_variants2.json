@@ -1,0 +1,12 @@
+{
+  "base_acc": 0.7167,
+  "n": 60,
+  "variants": [
+    {
+      "name": "attn-fp32",
+      "per_channel": false,
+      "acc": 0.1,
+      "size_gb": 0.78
+    }
+  ]
+}

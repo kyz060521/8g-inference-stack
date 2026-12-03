@@ -1,0 +1,18 @@
+﻿{
+  "name": "vllm_awq",
+  "engine": "vllm",
+  "backend": "openai",
+  "quant": "AWQ-4bit",
+  "repeat": 2,
+  "vllm": {
+    "model_path": "./models/qwen2.5-1.5b-instruct-awq",
+    "served_name": "qwen25-15b-awq",
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.85,
+    "dtype": "half"
+  },
+  "cells": [
+    {"model": "qwen25-15b-awq", "input_tokens": 512, "output_tokens": 128, "concurrency": 1, "n_requests": 6,  "warmup": 2, "num_ctx": 4096},
+    {"model": "qwen25-15b-awq", "input_tokens": 512, "output_tokens": 128, "concurrency": 4, "n_requests": 12, "warmup": 2, "num_ctx": 4096}
+  ]
+}

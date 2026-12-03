@@ -1,0 +1,2 @@
+﻿tag,layers,params_b,weights_gb,accuracy,arith,longctx,format,knowledge,eval_median_s,prefill_ms,decode_ms_per_step,decode_tps,decode_gbps
+prune-L24b,24,1.357,2.713,0.4,0.0,0.7,0.0,0.95,0.457,55.73,34.578,28.9,78.5

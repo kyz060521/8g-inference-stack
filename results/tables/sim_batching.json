@@ -1,0 +1,28 @@
+[
+  {
+    "policy": "static",
+    "n": 48,
+    "ttft_p50_ms": 7208.436265126545,
+    "ttft_p95_ms": 11544.387191046477,
+    "latency_p50_ms": 10534.853990508891,
+    "throughput_tok_s": 245.52642530170598,
+    "kv_peak_blocks": 400,
+    "kv_peak_ratio": 0.78125,
+    "preemptions": 0,
+    "steps": 1536,
+    "window_s": 30.758400000000027
+  },
+  {
+    "policy": "continuous",
+    "n": 48,
+    "ttft_p50_ms": 2233.0647505579936,
+    "ttft_p95_ms": 3783.8408341479144,
+    "latency_p50_ms": 5591.329326540965,
+    "throughput_tok_s": 333.4746361452584,
+    "kv_peak_blocks": 431,
+    "kv_peak_ratio": 0.841796875,
+    "preemptions": 0,
+    "steps": 1016,
+    "window_s": 22.64640000000006
+  }
+]

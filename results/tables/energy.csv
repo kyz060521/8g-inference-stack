@@ -1,0 +1,16 @@
+﻿config,model,quant,concurrency,agg_output_tps,power_mean_w,tokens_per_joule,wh_per_1k_tokens
+7B Q4_K_M 基线,qwen25-7b-q4km,Q4_K_M,1,50.7,92.8,0.5463,0.508
+7B Q4_K_M 基线,qwen25-7b-q4km,Q4_K_M,1,47.17,93.4,0.505,0.55
+7B Q4_K_M 基线,qwen25-7b-q4km,Q4_K_M,2,48.13,95.1,0.5061,0.549
+7B Q4_K_M 基线,qwen25-7b-q4km,Q4_K_M,4,47.89,95.0,0.5041,0.551
+7B Q4_K_M 基线,qwen25-7b-q4km,Q4_K_M,1,37.91,94.6,0.4007,0.693
+7B Q4_K_M + NUM_PARALLEL=4,qwen25-7b-q4km,Q4_K_M,1,51.0,92.2,0.5528,0.502
+7B Q4_K_M + NUM_PARALLEL=4,qwen25-7b-q4km,Q4_K_M,4,131.8,107.0,1.2317,0.226
+7B Q4_K_M + P4 + KV q8_0,qwen25-7b-q4km,Q4_K_M,1,50.48,92.1,0.5481,0.507
+7B Q4_K_M + P4 + KV q8_0,qwen25-7b-q4km,Q4_K_M,4,130.62,108.0,1.21,0.23
+1.5B 量化对照,qwen25-15b-q4km,Q4_K_M,1,147.03,65.8,2.2345,0.124
+1.5B 量化对照,qwen25-15b-q4km,Q4_K_M,4,153.24,70.8,2.1659,0.128
+1.5B 量化对照,qwen25-15b-q8,Q8_0,1,112.66,70.8,1.5912,0.175
+1.5B 量化对照,qwen25-15b-q8,Q8_0,4,114.37,73.7,1.5518,0.179
+1.5B vLLM FP16,qwen25-15b-fp16,F16,1,67.5,76.6,0.8813,0.315
+1.5B vLLM FP16,qwen25-15b-fp16,F16,4,219.14,70.7,3.1018,0.09

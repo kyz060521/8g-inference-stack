@@ -1,0 +1,14 @@
+{
+  "name": "baseline_7b",
+  "backend": "ollama",
+  "repeat": 3,
+  "quant": "Q4_K_M",
+  "server": {"name": "baseline", "port": 11500, "env": {}},
+  "cells": [
+    {"model": "qwen25-7b-q4km", "input_tokens": 128,  "output_tokens": 128, "concurrency": 1, "n_requests": 8,  "warmup": 2, "num_ctx": 4096},
+    {"model": "qwen25-7b-q4km", "input_tokens": 512,  "output_tokens": 128, "concurrency": 1, "n_requests": 8,  "warmup": 2, "num_ctx": 4096},
+    {"model": "qwen25-7b-q4km", "input_tokens": 512,  "output_tokens": 128, "concurrency": 2, "n_requests": 10, "warmup": 2, "num_ctx": 4096},
+    {"model": "qwen25-7b-q4km", "input_tokens": 512,  "output_tokens": 128, "concurrency": 4, "n_requests": 12, "warmup": 2, "num_ctx": 4096},
+    {"model": "qwen25-7b-q4km", "input_tokens": 2048, "output_tokens": 128, "concurrency": 1, "n_requests": 4,  "warmup": 1, "num_ctx": 4096}
+  ]
+}

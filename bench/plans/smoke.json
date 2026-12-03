@@ -1,0 +1,10 @@
+{
+  "name": "smoke",
+  "backend": "ollama",
+  "repeat": 1,
+  "quant": "Q4_K_M",
+  "cells": [
+    {"model": "qwen2.5:7b", "input_tokens": 64, "output_tokens": 16,
+     "concurrency": 1, "n_requests": 2, "warmup": 1, "num_ctx": 2048}
+  ]
+}

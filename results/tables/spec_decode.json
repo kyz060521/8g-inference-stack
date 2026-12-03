@@ -1,0 +1,142 @@
+{
+  "baseline": {
+    "k": 0,
+    "concurrency": {
+      "c1": {
+        "tps_median": 67.9,
+        "tps_min": 63.2,
+        "tps_max": 67.9,
+        "clocks": [
+          2640,
+          2640,
+          2640,
+          2640,
+          2640
+        ]
+      },
+      "c4": {
+        "tps_median": 237.4,
+        "tps_min": 235.6,
+        "tps_max": 240.7,
+        "clocks": [
+          2640,
+          2640,
+          2640,
+          2640,
+          2640
+        ]
+      },
+      "c8": {
+        "tps_median": 415.9,
+        "tps_min": 413.7,
+        "tps_max": 416.8,
+        "clocks": [
+          2640,
+          2640,
+          2640,
+          2640,
+          2640
+        ]
+      }
+    },
+    "spec_counters": {},
+    "acceptance_rate": null,
+    "mean_accepted_per_step": null
+  },
+  "k3": {
+    "k": 3,
+    "concurrency": {
+      "c1": {
+        "tps_median": 86.6,
+        "tps_min": 81.0,
+        "tps_max": 87.8,
+        "clocks": [
+          2640,
+          2640,
+          2640,
+          2640,
+          2640
+        ]
+      },
+      "c4": {
+        "tps_median": 262.8,
+        "tps_min": 256.2,
+        "tps_max": 269.3,
+        "clocks": [
+          2640,
+          2640,
+          2640,
+          2640,
+          2640
+        ]
+      },
+      "c8": {
+        "tps_median": 422.9,
+        "tps_min": 418.3,
+        "tps_max": 441.4,
+        "clocks": [
+          2640,
+          2640,
+          2640,
+          2640,
+          2640
+        ]
+      }
+    },
+    "spec_counters": {
+      "vllm:spec_decode_num_accepted_tokens_total": 1725.0,
+      "vllm:spec_decode_num_draft_tokens_total": 2172.0,
+      "vllm:spec_decode_num_emitted_tokens_total": 2258.0
+    },
+    "acceptance_rate": 0.794,
+    "mean_accepted_per_step": 2.38
+  },
+  "k5": {
+    "k": 5,
+    "concurrency": {
+      "c1": {
+        "tps_median": 78.2,
+        "tps_min": 71.2,
+        "tps_max": 80.7,
+        "clocks": [
+          2640,
+          2640,
+          2640,
+          2640,
+          2640
+        ]
+      },
+      "c4": {
+        "tps_median": 229.7,
+        "tps_min": 219.8,
+        "tps_max": 242.0,
+        "clocks": [
+          2640,
+          2640,
+          2640,
+          2640,
+          2640
+        ]
+      },
+      "c8": {
+        "tps_median": 391.3,
+        "tps_min": 354.7,
+        "tps_max": 406.4,
+        "clocks": [
+          2640,
+          2640,
+          2640,
+          2640,
+          2640
+        ]
+      }
+    },
+    "spec_counters": {
+      "vllm:spec_decode_num_accepted_tokens_total": 1733.0,
+      "vllm:spec_decode_num_draft_tokens_total": 2325.0,
+      "vllm:spec_decode_num_emitted_tokens_total": 1818.0
+    },
+    "acceptance_rate": 0.745,
+    "mean_accepted_per_step": 3.73
+  }
+}

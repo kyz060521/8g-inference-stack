@@ -1,0 +1,13 @@
+{
+  "model": "models/qwen2.5-0.5b-instruct",
+  "steps": 400,
+  "lr": 5e-06,
+  "domain_ppl_before": 28.68,
+  "domain_ppl_after": 28.56,
+  "domain_delta_pct": -0.41,
+  "ood_ppl_before": 6.7,
+  "ood_ppl_after": 6.69,
+  "ood_delta_pct": -0.12,
+  "train_blocks": 28,
+  "test_blocks": 4
+}

@@ -1,0 +1,29 @@
+{
+  "base_acc": 0.7167,
+  "n": 60,
+  "variants": [
+    {
+      "name": "int8-pertensor",
+      "per_channel": false,
+      "exclude": null,
+      "acc": 0.1167,
+      "size_gb": 0.65
+    },
+    {
+      "name": "int8-perchannel",
+      "per_channel": true,
+      "exclude": null,
+      "acc": 0.1,
+      "size_gb": 0.65
+    },
+    {
+      "name": "int8-pc-nohead",
+      "per_channel": true,
+      "exclude": [
+        "/lm_head/MatMul"
+      ],
+      "acc": 0.1,
+      "size_gb": 1.06
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "A_teacher": {
+    "model": "qwen2.5-1.5b-instruct",
+    "set": "test240",
+    "system": false,
+    "acc": 0.8292,
+    "by_cat": {
+      "arith": 0.4306,
+      "extract": 1.0,
+      "longctx": 1.0,
+      "format": 1.0
+    }
+  },
+  "B_base_system": {
+    "model": "qwen2.5-0.5b-instruct",
+    "set": "test240",
+    "system": true,
+    "acc": 0.7625,
+    "by_cat": {
+      "arith": 0.3056,
+      "extract": 1.0,
+      "longctx": 0.9028,
+      "format": 1.0
+    }
+  },
+  "C_base_ood": {
+    "model": "qwen2.5-0.5b-instruct",
+    "set": "ood60",
+    "system": false,
+    "acc": 0.45,
+    "by_cat": {
+      "arith": 0.0556,
+      "extract": 0.0,
+      "longctx": 1.0,
+      "format": 0.9333
+    }
+  },
+  "E_best_ood": {
+    "model": "distilled-lr3.2e-3",
+    "set": "ood60",
+    "system": false,
+    "acc": 0.5333,
+    "by_cat": {
+      "arith": 0.2778,
+      "extract": 0.0,
+      "longctx": 1.0,
+      "format": 1.0
+    }
+  },
+  "D_dev_lr_sweep": {
+    "8e-4": 0.7708,
+    "1.6e-3": 0.8333,
+    "3.2e-3": 0.8125
+  },
+  "selected_by_dev": "1.6e-3"
+}

@@ -1,0 +1,22 @@
+﻿{
+  "artifact": "qwen25-0.5b-distill-v2-7b",
+  "teacher": "Qwen2.5-7B Q4_K_M (Ollama)",
+  "method": "sequence-level KD (CE on teacher answers, no logits)",
+  "quality": {
+    "dataset": "eval_cn_240 (240 items, greedy)",
+    "this_model": 0.8583,
+    "base_0_5b": 0.7083,
+    "delta_pp": 15.0,
+    "by_cat": {"arith": 0.70, "extract": 1.0, "format": 1.0, "longctx": 0.90},
+    "ood60": {"base": 0.45, "v1_1.5b_teacher": 0.533, "this": 0.55}
+  },
+  "serving": {
+    "engine": "vLLM 0.6.6",
+    "gpu": "RTX 4060 Laptop 8 GB",
+    "max_model_len": 4096,
+    "c1": {"ttft_p50_ms": 31.8, "tpot_p50_ms": 15.03, "agg_out_tps": 63.0},
+    "c8": {"ttft_p50_ms": 89.4, "tpot_p50_ms": 15.47, "agg_out_tps": 419.8}
+  },
+  "size_gb": 0.99,
+  "license": "Apache-2.0 (inherited from Qwen2.5-0.5B-Instruct)"
+}

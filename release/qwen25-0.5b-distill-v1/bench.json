@@ -1,0 +1,26 @@
+﻿{
+  "artifact": "qwen25-0.5b-distill-v1",
+  "quality": {
+    "dataset": "eval_cn_240 (240 items, greedy, temperature=0)",
+    "this_model": 0.8208,
+    "base_0.5b": 0.7083,
+    "delta_pp": 11.25,
+    "mcnemar_p": 0.0,
+    "discordant": { "base_only": 3, "model_only": 30 },
+    "by_cat": { "arith": 0.4722, "extract": 1.0, "format": 1.0, "longctx": 0.9306 }
+  },
+  "serving": {
+    "engine": "vLLM 0.6.6",
+    "gpu": "RTX 4060 Laptop 8 GB",
+    "max_model_len": 4096,
+    "gpu_mem_util": 0.80,
+    "concurrency": {
+      "c1": { "ttft_p50_ms": 21.4, "tpot_p50_ms": 9.14, "agg_out_tps": 102.0 },
+      "c2": { "ttft_p50_ms": 28.1, "tpot_p50_ms": 8.13, "agg_out_tps": 220.0 },
+      "c4": { "ttft_p50_ms": 46.8, "tpot_p50_ms": 8.30, "agg_out_tps": 393.3 },
+      "c8": { "ttft_p50_ms": 77.7, "tpot_p50_ms": 8.67, "agg_out_tps": 436.5 }
+    }
+  },
+  "size_gb": 0.94,
+  "license": "Apache-2.0 (inherited from Qwen2.5-0.5B-Instruct)"
+}

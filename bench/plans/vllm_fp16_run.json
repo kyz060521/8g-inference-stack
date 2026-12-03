@@ -1,0 +1,10 @@
+{
+  "name": "vllm_15b_fp16",
+  "backend": "openai",
+  "repeat": 2,
+  "quant": "FP16",
+  "cells": [
+    {"model": "qwen25-15b-fp16", "input_tokens": 512, "output_tokens": 128, "concurrency": 1, "n_requests": 6,  "warmup": 2, "num_ctx": 4096},
+    {"model": "qwen25-15b-fp16", "input_tokens": 512, "output_tokens": 128, "concurrency": 4, "n_requests": 12, "warmup": 2, "num_ctx": 4096}
+  ]
+}

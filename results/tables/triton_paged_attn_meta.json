@@ -1,0 +1,8 @@
+{
+  "H": 12,
+  "HKV": 2,
+  "D": 128,
+  "block": 16,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "triton": "3.1.0"
+}

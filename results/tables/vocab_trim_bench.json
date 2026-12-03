@@ -1,0 +1,38 @@
+{
+  "rows": [
+    {
+      "vocab": 151936,
+      "gemv_us": 1079.0,
+      "weight_mb": 272.3,
+      "gbps": 252.3
+    },
+    {
+      "vocab": 100000,
+      "gemv_us": 708.1,
+      "weight_mb": 179.2,
+      "gbps": 253.1
+    },
+    {
+      "vocab": 50000,
+      "gemv_us": 357.2,
+      "weight_mb": 89.6,
+      "gbps": 250.9
+    },
+    {
+      "vocab": 40000,
+      "gemv_us": 286.9,
+      "weight_mb": 71.7,
+      "gbps": 249.9
+    },
+    {
+      "vocab": 20000,
+      "gemv_us": 133.1,
+      "weight_mb": 35.8,
+      "gbps": 269.4
+    }
+  ],
+  "step_us_at_154tps": 6472.5,
+  "lm_head_share": 0.167,
+  "trim_40k_saving_us": 792.1,
+  "trim_40k_speedup_ceiling": 1.139
+}

@@ -1,0 +1,11 @@
+{
+  "name": "kv_cap_f16",
+  "backend": "ollama",
+  "repeat": 1,
+  "quant": "Q4_K_M",
+  "server": {"name": "kvcap16", "port": 11556,
+             "env": {"OLLAMA_NUM_PARALLEL": "1", "OLLAMA_KV_CACHE_TYPE": "f16"}},
+  "cells": [
+    {"model": "qwen25-7b-q4km", "input_tokens": 24000, "output_tokens": 32, "concurrency": 1, "n_requests": 1, "warmup": 1, "num_ctx": 32768}
+  ]
+}

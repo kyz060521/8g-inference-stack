@@ -1,0 +1,20 @@
+﻿{
+  "name": "vllm_chunk_off",
+  "engine": "vllm",
+  "backend": "openai",
+  "quant": "FP16",
+  "repeat": 1,
+  "vllm": {
+    "model_path": "./models/qwen2.5-1.5b-instruct",
+    "served_name": "qwen25-15b-fp16",
+    "max_model_len": 4096,
+    "gpu_memory_utilization": 0.85,
+    "dtype": "half",
+    "extra_args": ["--max-num-seqs", "8"]
+  },
+  "cells": [
+    {"model": "qwen25-15b-fp16", "input_tokens": 128, "output_tokens": 128,
+     "concurrency": 6, "n_requests": 24, "warmup": 2, "num_ctx": 4096,
+     "mix": [{"input_tokens": 128, "weight": 3}, {"input_tokens": 1536, "weight": 1}]}
+  ]
+}

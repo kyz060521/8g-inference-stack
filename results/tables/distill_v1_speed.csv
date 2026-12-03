@@ -1,0 +1,3 @@
+﻿tag,layers,weights_gb,decode_ms_per_step,decode_tps,decode_gbps,clocks_power_temp
+base-0.5b,24,0.988,26.117,38.3,37.8,"780 MHz, 15.89 W, 50"
+distill-v1,24,0.988,23.418,42.7,42.2,"780 MHz, 12.22 W, 51"

@@ -1,0 +1,14 @@
+{
+  "base_0.5b": {
+    "letter_5shot": 0.4485,
+    "text_5shot_60": 0.35
+  },
+  "v2_7b_teacher": {
+    "letter_5shot": 0.4338,
+    "text_5shot_60": 0.3667
+  },
+  "teacher_1.5b": {
+    "letter_5shot": 0.5735,
+    "text_5shot_60": 0.3667
+  }
+}

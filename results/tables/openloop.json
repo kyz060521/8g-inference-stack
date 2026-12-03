@@ -1,0 +1,105 @@
+{
+  "model": "qwen25-0.5b-distill-v1",
+  "slo_ms": 500.0,
+  "duration_s": 20.0,
+  "levels": [
+    {
+      "qps_target": 1.0,
+      "issued": 20,
+      "ok": 20,
+      "failed": 0,
+      "codes": {
+        "200": 20
+      },
+      "ttft_p50_ms": 19.2,
+      "ttft_p95_ms": 73.1,
+      "ttft_max_ms": 73.1,
+      "wall_s": 18.5,
+      "achieved_qps": 1.08,
+      "slo_ms": 500.0,
+      "slo_met": true
+    },
+    {
+      "qps_target": 2.0,
+      "issued": 48,
+      "ok": 48,
+      "failed": 0,
+      "codes": {
+        "200": 48
+      },
+      "ttft_p50_ms": 20.7,
+      "ttft_p95_ms": 28.3,
+      "ttft_max_ms": 29.5,
+      "wall_s": 20.1,
+      "achieved_qps": 2.39,
+      "slo_ms": 500.0,
+      "slo_met": true
+    },
+    {
+      "qps_target": 4.0,
+      "issued": 90,
+      "ok": 90,
+      "failed": 0,
+      "codes": {
+        "200": 90
+      },
+      "ttft_p50_ms": 19.6,
+      "ttft_p95_ms": 27.8,
+      "ttft_max_ms": 58.5,
+      "wall_s": 20.4,
+      "achieved_qps": 4.42,
+      "slo_ms": 500.0,
+      "slo_met": true
+    },
+    {
+      "qps_target": 8.0,
+      "issued": 182,
+      "ok": 182,
+      "failed": 0,
+      "codes": {
+        "200": 182
+      },
+      "ttft_p50_ms": 19.6,
+      "ttft_p95_ms": 27.6,
+      "ttft_max_ms": 32.6,
+      "wall_s": 20.3,
+      "achieved_qps": 8.95,
+      "slo_ms": 500.0,
+      "slo_met": true
+    },
+    {
+      "qps_target": 16.0,
+      "issued": 324,
+      "ok": 324,
+      "failed": 0,
+      "codes": {
+        "200": 324
+      },
+      "ttft_p50_ms": 20.0,
+      "ttft_p95_ms": 29.1,
+      "ttft_max_ms": 36.9,
+      "wall_s": 20.3,
+      "achieved_qps": 15.93,
+      "slo_ms": 500.0,
+      "slo_met": true
+    },
+    {
+      "qps_target": 24.0,
+      "issued": 465,
+      "ok": 465,
+      "failed": 0,
+      "codes": {
+        "200": 465
+      },
+      "ttft_p50_ms": 21.5,
+      "ttft_p95_ms": 30.7,
+      "ttft_max_ms": 38.0,
+      "wall_s": 20.4,
+      "achieved_qps": 22.8,
+      "slo_ms": 500.0,
+      "slo_met": true
+    }
+  ],
+  "max_qps_meeting_slo": 24.0,
+  "goodput_at_operating_point": 22.8
+}

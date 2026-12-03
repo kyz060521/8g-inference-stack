@@ -1,0 +1,5 @@
+﻿config,bucket,n,ttft_p50_ms,ttft_p95_ms,itl_p50_ms,itl_p95_ms
+chunk off,short(128),18,84.2,282.6,16.84,19.99
+chunk off,long(1536),6,209.9,304.0,18.09,19.65
+chunk on,short(128),18,52.2,140.2,16.77,18.78
+chunk on,long(1536),6,214.1,262.1,16.77,18.57

@@ -1,0 +1,240 @@
+{"id": "arith-x000", "cat": "arith", "correct": true, "pred": "930"}
+{"id": "arith-x001", "cat": "arith", "correct": false, "pred": "4329"}
+{"id": "arith-x002", "cat": "arith", "correct": false, "pred": "583"}
+{"id": "arith-x003", "cat": "arith", "correct": true, "pred": "1435"}
+{"id": "arith-x004", "cat": "arith", "correct": true, "pred": "560"}
+{"id": "arith-x005", "cat": "arith", "correct": false, "pred": "491"}
+{"id": "arith-x006", "cat": "arith", "correct": true, "pred": "1437"}
+{"id": "arith-x007", "cat": "arith", "correct": false, "pred": "486"}
+{"id": "arith-x008", "cat": "arith", "correct": false, "pred": "875"}
+{"id": "arith-x009", "cat": "arith", "correct": true, "pred": "1064"}
+{"id": "arith-x010", "cat": "arith", "correct": false, "pred": "160.5"}
+{"id": "arith-x011", "cat": "arith", "correct": false, "pred": "532"}
+{"id": "arith-x012", "cat": "arith", "correct": false, "pred": "2097"}
+{"id": "arith-x013", "cat": "arith", "correct": true, "pred": "727.2"}
+{"id": "arith-x014", "cat": "arith", "correct": false, "pred": "350"}
+{"id": "arith-x015", "cat": "arith", "correct": true, "pred": "1111"}
+{"id": "arith-x016", "cat": "arith", "correct": true, "pred": "233.15"}
+{"id": "arith-x017", "cat": "arith", "correct": false, "pred": "390"}
+{"id": "arith-x018", "cat": "arith", "correct": true, "pred": "1072"}
+{"id": "arith-x019", "cat": "arith", "correct": false, "pred": "206.75"}
+{"id": "arith-x020", "cat": "arith", "correct": false, "pred": "632"}
+{"id": "arith-x021", "cat": "arith", "correct": true, "pred": "1220"}
+{"id": "arith-x022", "cat": "arith", "correct": false, "pred": "272.81"}
+{"id": "arith-x023", "cat": "arith", "correct": false, "pred": "647"}
+{"id": "arith-x024", "cat": "arith", "correct": true, "pred": "1358"}
+{"id": "arith-x025", "cat": "arith", "correct": false, "pred": "591.4"}
+{"id": "arith-x026", "cat": "arith", "correct": false, "pred": "590"}
+{"id": "arith-x027", "cat": "arith", "correct": true, "pred": "1262"}
+{"id": "arith-x028", "cat": "arith", "correct": true, "pred": "257.6"}
+{"id": "arith-x029", "cat": "arith", "correct": false, "pred": "501"}
+{"id": "arith-x030", "cat": "arith", "correct": true, "pred": "1138"}
+{"id": "arith-x031", "cat": "arith", "correct": false, "pred": "561.25"}
+{"id": "arith-x032", "cat": "arith", "correct": false, "pred": "374"}
+{"id": "arith-x033", "cat": "arith", "correct": true, "pred": "1252"}
+{"id": "arith-x034", "cat": "arith", "correct": false, "pred": "578.8"}
+{"id": "arith-x035", "cat": "arith", "correct": false, "pred": "497"}
+{"id": "arith-x036", "cat": "arith", "correct": true, "pred": "1217"}
+{"id": "arith-x037", "cat": "arith", "correct": false, "pred": "369"}
+{"id": "arith-x038", "cat": "arith", "correct": false, "pred": "706"}
+{"id": "arith-x039", "cat": "arith", "correct": true, "pred": "542"}
+{"id": "arith-x040", "cat": "arith", "correct": false, "pred": "635.1"}
+{"id": "arith-x041", "cat": "arith", "correct": false, "pred": "73"}
+{"id": "arith-x042", "cat": "arith", "correct": true, "pred": "1322"}
+{"id": "arith-x043", "cat": "arith", "correct": false, "pred": "378"}
+{"id": "arith-x044", "cat": "arith", "correct": false, "pred": "905"}
+{"id": "arith-x045", "cat": "arith", "correct": true, "pred": "1127"}
+{"id": "arith-x046", "cat": "arith", "correct": false, "pred": "241.6"}
+{"id": "arith-x047", "cat": "arith", "correct": false, "pred": "509"}
+{"id": "arith-x048", "cat": "arith", "correct": true, "pred": "1036"}
+{"id": "arith-x049", "cat": "arith", "correct": false, "pred": "591.6"}
+{"id": "arith-x050", "cat": "arith", "correct": false, "pred": "379"}
+{"id": "arith-x051", "cat": "arith", "correct": false, "pred": "1003"}
+{"id": "arith-x052", "cat": "arith", "correct": true, "pred": "450.9"}
+{"id": "arith-x053", "cat": "arith", "correct": false, "pred": "705"}
+{"id": "arith-x054", "cat": "arith", "correct": true, "pred": "1445"}
+{"id": "arith-x055", "cat": "arith", "correct": true, "pred": "463.5"}
+{"id": "arith-x056", "cat": "arith", "correct": false, "pred": "685"}
+{"id": "arith-x057", "cat": "arith", "correct": true, "pred": "811"}
+{"id": "arith-x058", "cat": "arith", "correct": false, "pred": "628"}
+{"id": "arith-x059", "cat": "arith", "correct": false, "pred": "496"}
+{"id": "arith-x060", "cat": "arith", "correct": true, "pred": "1689"}
+{"id": "arith-x061", "cat": "arith", "correct": false, "pred": "584.8"}
+{"id": "arith-x062", "cat": "arith", "correct": false, "pred": "573"}
+{"id": "arith-x063", "cat": "arith", "correct": true, "pred": "1228"}
+{"id": "arith-x064", "cat": "arith", "correct": true, "pred": "783"}
+{"id": "arith-x065", "cat": "arith", "correct": false, "pred": "596"}
+{"id": "arith-x066", "cat": "arith", "correct": false, "pred": "1408"}
+{"id": "arith-x067", "cat": "arith", "correct": false, "pred": "129.9"}
+{"id": "arith-x068", "cat": "arith", "correct": false, "pred": "645"}
+{"id": "arith-x069", "cat": "arith", "correct": true, "pred": "1422"}
+{"id": "arith-x070", "cat": "arith", "correct": true, "pred": "511.2"}
+{"id": "arith-x071", "cat": "arith", "correct": false, "pred": "533"}
+{"id": "extract-x000", "cat": "extract", "correct": true, "pred": "南京"}
+{"id": "extract-x001", "cat": "extract", "correct": true, "pred": "8281元"}
+{"id": "extract-x002", "cat": "extract", "correct": true, "pred": "武汉"}
+{"id": "extract-x003", "cat": "extract", "correct": true, "pred": "4296元"}
+{"id": "extract-x004", "cat": "extract", "correct": true, "pred": "杭州"}
+{"id": "extract-x005", "cat": "extract", "correct": true, "pred": "西安"}
+{"id": "extract-x006", "cat": "extract", "correct": true, "pred": "杭州"}
+{"id": "extract-x007", "cat": "extract", "correct": true, "pred": "成都"}
+{"id": "extract-x008", "cat": "extract", "correct": true, "pred": "5459元"}
+{"id": "extract-x009", "cat": "extract", "correct": true, "pred": "武汉"}
+{"id": "extract-x010", "cat": "extract", "correct": true, "pred": "南京"}
+{"id": "extract-x011", "cat": "extract", "correct": true, "pred": "1461元"}
+{"id": "extract-x012", "cat": "extract", "correct": true, "pred": "2532元"}
+{"id": "extract-x013", "cat": "extract", "correct": true, "pred": "西安"}
+{"id": "extract-x014", "cat": "extract", "correct": true, "pred": "9153元"}
+{"id": "extract-x015", "cat": "extract", "correct": true, "pred": "6361元"}
+{"id": "extract-x016", "cat": "extract", "correct": true, "pred": "7333元"}
+{"id": "extract-x017", "cat": "extract", "correct": true, "pred": "南京"}
+{"id": "extract-x018", "cat": "extract", "correct": true, "pred": "武汉"}
+{"id": "extract-x019", "cat": "extract", "correct": true, "pred": "1357元"}
+{"id": "extract-x020", "cat": "extract", "correct": true, "pred": "9698元"}
+{"id": "extract-x021", "cat": "extract", "correct": true, "pred": "武汉"}
+{"id": "extract-x022", "cat": "extract", "correct": true, "pred": "武汉"}
+{"id": "extract-x023", "cat": "extract", "correct": true, "pred": "5413元"}
+{"id": "extract-x024", "cat": "extract", "correct": true, "pred": "武汉"}
+{"id": "extract-x025", "cat": "extract", "correct": true, "pred": "合肥"}
+{"id": "extract-x026", "cat": "extract", "correct": true, "pred": "西安"}
+{"id": "extract-x027", "cat": "extract", "correct": true, "pred": "合肥"}
+{"id": "extract-x028", "cat": "extract", "correct": true, "pred": "3639元"}
+{"id": "extract-x029", "cat": "extract", "correct": true, "pred": "南京"}
+{"id": "extract-x030", "cat": "extract", "correct": true, "pred": "成都"}
+{"id": "extract-x031", "cat": "extract", "correct": true, "pred": "5609元"}
+{"id": "extract-x032", "cat": "extract", "correct": true, "pred": "杭州"}
+{"id": "extract-x033", "cat": "extract", "correct": true, "pred": "南京"}
+{"id": "extract-x034", "cat": "extract", "correct": true, "pred": "7126元"}
+{"id": "extract-x035", "cat": "extract", "correct": true, "pred": "1165元"}
+{"id": "extract-x036", "cat": "extract", "correct": true, "pred": "9109元"}
+{"id": "extract-x037", "cat": "extract", "correct": true, "pred": "成都"}
+{"id": "extract-x038", "cat": "extract", "correct": true, "pred": "6131元"}
+{"id": "extract-x039", "cat": "extract", "correct": true, "pred": "合肥"}
+{"id": "extract-x040", "cat": "extract", "correct": true, "pred": "成都"}
+{"id": "extract-x041", "cat": "extract", "correct": true, "pred": "1028元"}
+{"id": "extract-x042", "cat": "extract", "correct": true, "pred": "武汉"}
+{"id": "extract-x043", "cat": "extract", "correct": true, "pred": "合肥"}
+{"id": "extract-x044", "cat": "extract", "correct": true, "pred": "2892元"}
+{"id": "extract-x045", "cat": "extract", "correct": true, "pred": "7152元"}
+{"id": "extract-x046", "cat": "extract", "correct": true, "pred": "合肥"}
+{"id": "extract-x047", "cat": "extract", "correct": true, "pred": "8188元"}
+{"id": "ctx-x000", "cat": "longctx", "correct": true, "pred": "SN-90395"}
+{"id": "ctx-x001", "cat": "longctx", "correct": false, "pred": "28967"}
+{"id": "ctx-x002", "cat": "longctx", "correct": true, "pred": "SN-10591"}
+{"id": "ctx-x003", "cat": "longctx", "correct": true, "pred": "SN-74724"}
+{"id": "ctx-x004", "cat": "longctx", "correct": true, "pred": "SN-33664"}
+{"id": "ctx-x005", "cat": "longctx", "correct": false, "pred": "70271"}
+{"id": "ctx-x006", "cat": "longctx", "correct": true, "pred": "SN-99197"}
+{"id": "ctx-x007", "cat": "longctx", "correct": true, "pred": "SN-81161"}
+{"id": "ctx-x008", "cat": "longctx", "correct": false, "pred": "26087"}
+{"id": "ctx-x009", "cat": "longctx", "correct": true, "pred": "SN-80147"}
+{"id": "ctx-x010", "cat": "longctx", "correct": false, "pred": "22263"}
+{"id": "ctx-x011", "cat": "longctx", "correct": true, "pred": "SN-26568"}
+{"id": "ctx-x012", "cat": "longctx", "correct": true, "pred": "SN-95991"}
+{"id": "ctx-x013", "cat": "longctx", "correct": false, "pred": "56791"}
+{"id": "ctx-x014", "cat": "longctx", "correct": true, "pred": "SN-38108"}
+{"id": "ctx-x015", "cat": "longctx", "correct": true, "pred": "SN-22155"}
+{"id": "ctx-x016", "cat": "longctx", "correct": true, "pred": "SN-17242"}
+{"id": "ctx-x017", "cat": "longctx", "correct": true, "pred": "SN-64834"}
+{"id": "ctx-x018", "cat": "longctx", "correct": false, "pred": "59144"}
+{"id": "ctx-x019", "cat": "longctx", "correct": false, "pred": "78868"}
+{"id": "ctx-x020", "cat": "longctx", "correct": true, "pred": "SN-12900"}
+{"id": "ctx-x021", "cat": "longctx", "correct": true, "pred": "SN-18502"}
+{"id": "ctx-x022", "cat": "longctx", "correct": true, "pred": "SN-12215"}
+{"id": "ctx-x023", "cat": "longctx", "correct": true, "pred": "SN-86086"}
+{"id": "ctx-x024", "cat": "longctx", "correct": true, "pred": "SN-47943"}
+{"id": "ctx-x025", "cat": "longctx", "correct": true, "pred": "SN-98134"}
+{"id": "ctx-x026", "cat": "longctx", "correct": true, "pred": "SN-39846"}
+{"id": "ctx-x027", "cat": "longctx", "correct": true, "pred": "SN-86748"}
+{"id": "ctx-x028", "cat": "longctx", "correct": true, "pred": "SN-54812"}
+{"id": "ctx-x029", "cat": "longctx", "correct": true, "pred": "SN-68441"}
+{"id": "ctx-x030", "cat": "longctx", "correct": true, "pred": "SN-65594"}
+{"id": "ctx-x031", "cat": "longctx", "correct": true, "pred": "SN-87291"}
+{"id": "ctx-x032", "cat": "longctx", "correct": true, "pred": "SN-83642"}
+{"id": "ctx-x033", "cat": "longctx", "correct": false, "pred": "95718"}
+{"id": "ctx-x034", "cat": "longctx", "correct": true, "pred": "SN-30276"}
+{"id": "ctx-x035", "cat": "longctx", "correct": false, "pred": "42599"}
+{"id": "ctx-x036", "cat": "longctx", "correct": true, "pred": "SN-68945"}
+{"id": "ctx-x037", "cat": "longctx", "correct": false, "pred": "K113"}
+{"id": "ctx-x038", "cat": "longctx", "correct": true, "pred": "SN-57544"}
+{"id": "ctx-x039", "cat": "longctx", "correct": false, "pred": "51481"}
+{"id": "ctx-x040", "cat": "longctx", "correct": true, "pred": "SN-19722"}
+{"id": "ctx-x041", "cat": "longctx", "correct": true, "pred": "SN-13239"}
+{"id": "ctx-x042", "cat": "longctx", "correct": true, "pred": "SN-48238"}
+{"id": "ctx-x043", "cat": "longctx", "correct": true, "pred": "SN-38277"}
+{"id": "ctx-x044", "cat": "longctx", "correct": false, "pred": "53950"}
+{"id": "ctx-x045", "cat": "longctx", "correct": true, "pred": "SN-72455"}
+{"id": "ctx-x046", "cat": "longctx", "correct": true, "pred": "SN-59704"}
+{"id": "ctx-x047", "cat": "longctx", "correct": true, "pred": "SN-73695"}
+{"id": "ctx-x048", "cat": "longctx", "correct": false, "pred": "55487"}
+{"id": "ctx-x049", "cat": "longctx", "correct": true, "pred": "SN-86816"}
+{"id": "ctx-x050", "cat": "longctx", "correct": true, "pred": "SN-35232"}
+{"id": "ctx-x051", "cat": "longctx", "correct": true, "pred": "SN-59994"}
+{"id": "ctx-x052", "cat": "longctx", "correct": false, "pred": "K122"}
+{"id": "ctx-x053", "cat": "longctx", "correct": true, "pred": "SN-87920"}
+{"id": "ctx-x054", "cat": "longctx", "correct": true, "pred": "SN-40553"}
+{"id": "ctx-x055", "cat": "longctx", "correct": true, "pred": "SN-99727"}
+{"id": "ctx-x056", "cat": "longctx", "correct": false, "pred": "92134"}
+{"id": "ctx-x057", "cat": "longctx", "correct": false, "pred": "58817"}
+{"id": "ctx-x058", "cat": "longctx", "correct": true, "pred": "SN-86178"}
+{"id": "ctx-x059", "cat": "longctx", "correct": true, "pred": "SN-34260"}
+{"id": "ctx-x060", "cat": "longctx", "correct": true, "pred": "SN-13744"}
+{"id": "ctx-x061", "cat": "longctx", "correct": true, "pred": "SN-85447"}
+{"id": "ctx-x062", "cat": "longctx", "correct": true, "pred": "SN-63459"}
+{"id": "ctx-x063", "cat": "longctx", "correct": false, "pred": "K157"}
+{"id": "ctx-x064", "cat": "longctx", "correct": false, "pred": "26229"}
+{"id": "ctx-x065", "cat": "longctx", "correct": true, "pred": "SN-61377"}
+{"id": "ctx-x066", "cat": "longctx", "correct": true, "pred": "SN-80926"}
+{"id": "ctx-x067", "cat": "longctx", "correct": false, "pred": "96827"}
+{"id": "ctx-x068", "cat": "longctx", "correct": true, "pred": "SN-31852"}
+{"id": "ctx-x069", "cat": "longctx", "correct": true, "pred": "SN-64317"}
+{"id": "ctx-x070", "cat": "longctx", "correct": true, "pred": "SN-21001"}
+{"id": "ctx-x071", "cat": "longctx", "correct": true, "pred": "SN-20016"}
+{"id": "format-x000", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 16.3,\n  \"i"}
+{"id": "format-x001", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 11.4,\n  \"i"}
+{"id": "format-x002", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 18.3,\n  \"i"}
+{"id": "format-x003", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 15.1,\n  \"i"}
+{"id": "format-x004", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 20.8,\n  \"i"}
+{"id": "format-x005", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 16.1,\n  \"i"}
+{"id": "format-x006", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 9.3,\n  \"is"}
+{"id": "format-x007", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 19,\n  \"is_"}
+{"id": "format-x008", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 14.1,\n  \"i"}
+{"id": "format-x009", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 10.8,\n  \"i"}
+{"id": "format-x010", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 12.5,\n  \"i"}
+{"id": "format-x011", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 16.3,\n  \"i"}
+{"id": "format-x012", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 10.9,\n  \"i"}
+{"id": "format-x013", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 15.5,\n  \"i"}
+{"id": "format-x014", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 9.3,\n  \"is"}
+{"id": "format-x015", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 15.3,\n  \"i"}
+{"id": "format-x016", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 22,\n  \"is_"}
+{"id": "format-x017", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 20.1,\n  \"i"}
+{"id": "format-x018", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 21,\n  \"is_"}
+{"id": "format-x019", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 17.4,\n  \"i"}
+{"id": "format-x020", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 18.8,\n  \"i"}
+{"id": "format-x021", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 12.3,\n  \"i"}
+{"id": "format-x022", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 20.3,\n  \"i"}
+{"id": "format-x023", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 13.2,\n  \"i"}
+{"id": "format-x024", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 13.4,\n  \"i"}
+{"id": "format-x025", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 20.9,\n  \"i"}
+{"id": "format-x026", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 12.1,\n  \"i"}
+{"id": "format-x027", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 8.7,\n  \"is"}
+{"id": "format-x028", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 21.8,\n  \"i"}
+{"id": "format-x029", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 9.7,\n  \"is"}
+{"id": "format-x030", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 13.6,\n  \"i"}
+{"id": "format-x031", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 9.8,\n  \"is"}
+{"id": "format-x032", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 11.8,\n  \"i"}
+{"id": "format-x033", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 20.7,\n  \"i"}
+{"id": "format-x034", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 18.4,\n  \"i"}
+{"id": "format-x035", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 21.8,\n  \"i"}
+{"id": "format-x036", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 16.9,\n  \"i"}
+{"id": "format-x037", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 20.4,\n  \"i"}
+{"id": "format-x038", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 13.6,\n  \"i"}
+{"id": "format-x039", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 18.4,\n  \"i"}
+{"id": "format-x040", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 12.5,\n  \"i"}
+{"id": "format-x041", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 11,\n  \"is_"}
+{"id": "format-x042", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 19,\n  \"is_"}
+{"id": "format-x043", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 15.4,\n  \"i"}
+{"id": "format-x044", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 15.9,\n  \"i"}
+{"id": "format-x045", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 18.5,\n  \"i"}
+{"id": "format-x046", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 13.9,\n  \"i"}
+{"id": "format-x047", "cat": "format", "correct": true, "pred": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 14.2,\n  \"i"}

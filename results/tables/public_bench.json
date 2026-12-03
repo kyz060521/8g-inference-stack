@@ -1,0 +1,54 @@
+{
+  "base_0.5b": {
+    "accuracy": 0.2941,
+    "n": 136,
+    "by_subject": {
+      "high_school_mathematics": 0.222,
+      "high_school_physics": 0.263,
+      "high_school_chemistry": 0.421,
+      "high_school_biology": 0.579,
+      "chinese_language_and_literature": 0.261,
+      "computer_network": 0.158,
+      "operating_system": 0.158
+    }
+  },
+  "v1_1.5b_teacher": {
+    "accuracy": 0.3456,
+    "n": 136,
+    "by_subject": {
+      "high_school_mathematics": 0.222,
+      "high_school_physics": 0.421,
+      "high_school_chemistry": 0.421,
+      "high_school_biology": 0.632,
+      "chinese_language_and_literature": 0.304,
+      "computer_network": 0.158,
+      "operating_system": 0.263
+    }
+  },
+  "v2_7b_teacher": {
+    "accuracy": 0.3529,
+    "n": 136,
+    "by_subject": {
+      "high_school_mathematics": 0.222,
+      "high_school_physics": 0.474,
+      "high_school_chemistry": 0.421,
+      "high_school_biology": 0.526,
+      "chinese_language_and_literature": 0.304,
+      "computer_network": 0.211,
+      "operating_system": 0.316
+    }
+  },
+  "teacher_1.5b": {
+    "accuracy": 0.4412,
+    "n": 136,
+    "by_subject": {
+      "high_school_mathematics": 0.333,
+      "high_school_physics": 0.632,
+      "high_school_chemistry": 0.368,
+      "high_school_biology": 0.579,
+      "chinese_language_and_literature": 0.348,
+      "computer_network": 0.211,
+      "operating_system": 0.632
+    }
+  }
+}

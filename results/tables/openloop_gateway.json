@@ -1,0 +1,60 @@
+{
+  "model": "qwen25-0.5b-distill-v1",
+  "slo_ms": 500.0,
+  "duration_s": 15.0,
+  "levels": [
+    {
+      "qps_target": 32.0,
+      "issued": 465,
+      "ok": 454,
+      "failed": 11,
+      "codes": {
+        "200": 454,
+        "429": 11
+      },
+      "ttft_p50_ms": 44.2,
+      "ttft_p95_ms": 315.9,
+      "ttft_max_ms": 495.5,
+      "wall_s": 15.0,
+      "achieved_qps": 30.17,
+      "slo_ms": 500.0,
+      "slo_met": true
+    },
+    {
+      "qps_target": 48.0,
+      "issued": 716,
+      "ok": 700,
+      "failed": 16,
+      "codes": {
+        "200": 700,
+        "429": 16
+      },
+      "ttft_p50_ms": 92.0,
+      "ttft_p95_ms": 188.4,
+      "ttft_max_ms": 239.3,
+      "wall_s": 15.1,
+      "achieved_qps": 46.48,
+      "slo_ms": 500.0,
+      "slo_met": true
+    },
+    {
+      "qps_target": 64.0,
+      "issued": 934,
+      "ok": 847,
+      "failed": 87,
+      "codes": {
+        "200": 847,
+        "429": 87
+      },
+      "ttft_p50_ms": 110.9,
+      "ttft_p95_ms": 183.5,
+      "ttft_max_ms": 216.3,
+      "wall_s": 15.1,
+      "achieved_qps": 55.98,
+      "slo_ms": 500.0,
+      "slo_met": true
+    }
+  ],
+  "max_qps_meeting_slo": 64.0,
+  "goodput_at_operating_point": 55.98
+}

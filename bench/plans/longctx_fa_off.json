@@ -1,0 +1,12 @@
+{
+  "name": "longctx_fa_off",
+  "backend": "ollama",
+  "repeat": 2,
+  "quant": "Q4_K_M",
+  "server": {"name": "longfa0", "port": 11554,
+             "env": {"OLLAMA_NUM_PARALLEL": "2", "OLLAMA_FLASH_ATTENTION": "0"}},
+  "cells": [
+    {"model": "qwen25-7b-q4km", "input_tokens": 6000, "output_tokens": 64, "concurrency": 1, "n_requests": 3, "warmup": 1, "num_ctx": 8192},
+    {"model": "qwen25-7b-q4km", "input_tokens": 6000, "output_tokens": 64, "concurrency": 2, "n_requests": 6, "warmup": 1, "num_ctx": 8192}
+  ]
+}

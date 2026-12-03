@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: llm-gateway
+  labels: {app: llm-gateway}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: llm-gateway}
+  strategy:
+    rollingUpdate: {maxSurge: 1, maxUnavailable: 0}
+  template:
+    metadata:
+      labels: {app: llm-gateway}
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8000"
+        prometheus.io/path: /metrics
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: gateway
+          image: registry.example.com/llm-gateway:0.1.0
+          ports: [{containerPort: 8000, name: http}]
+          env:
+            - {name: UPSTREAM_BASE_URL, value: "http://vllm.default.svc.cluster.local:8000"}
+            - {name: UPSTREAM_KIND, value: "openai"}
+            - {name: UPSTREAM_MODEL, value: "Qwen/Qwen2.5-1.5B-Instruct"}
+            - {name: MAX_CONCURRENCY, value: "8"}
+            - {name: MAX_QUEUE, value: "64"}
+            - {name: QUEUE_TIMEOUT_S, value: "20"}
+          resources:
+            requests: {cpu: "200m", memory: "256Mi"}
+            limits: {cpu: "1", memory: "512Mi"}
+          readinessProbe:
+            httpGet: {path: /readyz, port: http}
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet: {path: /healthz, port: http}
+            initialDelaySeconds: 10
+            periodSeconds: 20
+          securityContext:
+            runAsNonRoot: true
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: llm-gateway
+  labels: {app: llm-gateway}
+spec:
+  selector: {app: llm-gateway}
+  ports:
+    - {name: http, port: 80, targetPort: http}
+---
+apiVersion: policy/v1
+kind: PodDisruptionBudget
+metadata:
+  name: llm-gateway
+spec:
+  minAvailable: 1
+  selector:
+    matchLabels: {app: llm-gateway}

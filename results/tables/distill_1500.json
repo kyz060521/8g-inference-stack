@@ -1,0 +1,237 @@
+{
+  "n_items": 240,
+  "runs": [
+    {
+      "tag": "ext-distill-lr5e-5",
+      "lr": 5e-05,
+      "base_acc": 0.7083,
+      "cand_acc": 0.7167,
+      "delta_pp": 0.83,
+      "by_cat": {
+        "arith": {
+          "base": 0.3472,
+          "cand": 0.3611
+        },
+        "extract": {
+          "base": 0.8542,
+          "cand": 0.8958
+        },
+        "format": {
+          "base": 1.0,
+          "cand": 1.0
+        },
+        "longctx": {
+          "base": 0.7778,
+          "cand": 0.7639
+        }
+      },
+      "n_pairs": 240,
+      "base_only": 1,
+      "cand_only": 3,
+      "p_value": 0.625
+    },
+    {
+      "tag": "ext-distill-lr1e-4",
+      "lr": 0.0001,
+      "base_acc": 0.7083,
+      "cand_acc": 0.7417,
+      "delta_pp": 3.33,
+      "by_cat": {
+        "arith": {
+          "base": 0.3472,
+          "cand": 0.375
+        },
+        "extract": {
+          "base": 0.8542,
+          "cand": 1.0
+        },
+        "format": {
+          "base": 1.0,
+          "cand": 1.0
+        },
+        "longctx": {
+          "base": 0.7778,
+          "cand": 0.7639
+        }
+      },
+      "n_pairs": 240,
+      "base_only": 1,
+      "cand_only": 9,
+      "p_value": 0.0215
+    },
+    {
+      "tag": "ext-distill-lr2e-4",
+      "lr": 0.0002,
+      "base_acc": 0.7083,
+      "cand_acc": 0.7417,
+      "delta_pp": 3.33,
+      "by_cat": {
+        "arith": {
+          "base": 0.3472,
+          "cand": 0.4028
+        },
+        "extract": {
+          "base": 0.8542,
+          "cand": 1.0
+        },
+        "format": {
+          "base": 1.0,
+          "cand": 1.0
+        },
+        "longctx": {
+          "base": 0.7778,
+          "cand": 0.7361
+        }
+      },
+      "n_pairs": 240,
+      "base_only": 4,
+      "cand_only": 12,
+      "p_value": 0.0768
+    },
+    {
+      "tag": "ext-distill-lr4e-4",
+      "lr": 0.0004,
+      "base_acc": 0.7083,
+      "cand_acc": 0.7458,
+      "delta_pp": 3.75,
+      "by_cat": {
+        "arith": {
+          "base": 0.3472,
+          "cand": 0.4306
+        },
+        "extract": {
+          "base": 0.8542,
+          "cand": 1.0
+        },
+        "format": {
+          "base": 1.0,
+          "cand": 1.0
+        },
+        "longctx": {
+          "base": 0.7778,
+          "cand": 0.7222
+        }
+      },
+      "n_pairs": 240,
+      "base_only": 5,
+      "cand_only": 14,
+      "p_value": 0.0636
+    },
+    {
+      "tag": "ext-distill-lr8e-4",
+      "lr": 0.0008,
+      "base_acc": 0.7083,
+      "cand_acc": 0.7583,
+      "delta_pp": 5.0,
+      "by_cat": {
+        "arith": {
+          "base": 0.3472,
+          "cand": 0.4444
+        },
+        "extract": {
+          "base": 0.8542,
+          "cand": 1.0
+        },
+        "format": {
+          "base": 1.0,
+          "cand": 1.0
+        },
+        "longctx": {
+          "base": 0.7778,
+          "cand": 0.75
+        }
+      },
+      "n_pairs": 240,
+      "base_only": 4,
+      "cand_only": 16,
+      "p_value": 0.0118
+    },
+    {
+      "tag": "ext-distill-lr1.6e-3",
+      "lr": 0.0016,
+      "base_acc": 0.7083,
+      "cand_acc": 0.7917,
+      "delta_pp": 8.33,
+      "by_cat": {
+        "arith": {
+          "base": 0.3472,
+          "cand": 0.4583
+        },
+        "extract": {
+          "base": 0.8542,
+          "cand": 1.0
+        },
+        "format": {
+          "base": 1.0,
+          "cand": 1.0
+        },
+        "longctx": {
+          "base": 0.7778,
+          "cand": 0.8472
+        }
+      },
+      "n_pairs": 240,
+      "base_only": 2,
+      "cand_only": 22,
+      "p_value": 0.0
+    },
+    {
+      "tag": "ext-distill-lr3.2e-3",
+      "lr": 0.0032,
+      "base_acc": 0.7083,
+      "cand_acc": 0.8208,
+      "delta_pp": 11.25,
+      "by_cat": {
+        "arith": {
+          "base": 0.3472,
+          "cand": 0.4722
+        },
+        "extract": {
+          "base": 0.8542,
+          "cand": 1.0
+        },
+        "format": {
+          "base": 1.0,
+          "cand": 1.0
+        },
+        "longctx": {
+          "base": 0.7778,
+          "cand": 0.9306
+        }
+      },
+      "n_pairs": 240,
+      "base_only": 3,
+      "cand_only": 30,
+      "p_value": 0.0
+    },
+    {
+      "tag": "ext-distill-lr6.4e-3",
+      "lr": 0.0064,
+      "base_acc": 0.7083,
+      "cand_acc": 0.8292,
+      "delta_pp": 12.08,
+      "by_cat": {
+        "arith": {
+          "base": 0.3472,
+          "cand": 0.4583
+        },
+        "extract": {
+          "base": 0.8542,
+          "cand": 1.0
+        },
+        "format": {
+          "base": 1.0,
+          "cand": 1.0
+        },
+        "longctx": {
+          "base": 0.7778,
+          "cand": 0.9722
+        }
+      },
+      "n_pairs": 240,
+      "base_only": 1,
+      "cand_only": 30,
+      "p_value": 0.0
+    }
+  ]
+}

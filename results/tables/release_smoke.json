@@ -1,0 +1,26 @@
+{
+  "c1": {
+    "requests": 3,
+    "ttft_p50_ms": 31.8,
+    "tpot_p50_ms": 15.03,
+    "agg_out_tps": 63.0
+  },
+  "c2": {
+    "requests": 2,
+    "ttft_p50_ms": 34.7,
+    "tpot_p50_ms": 15.19,
+    "agg_out_tps": 123.8
+  },
+  "c4": {
+    "requests": 4,
+    "ttft_p50_ms": 44.3,
+    "tpot_p50_ms": 15.61,
+    "agg_out_tps": 235.1
+  },
+  "c8": {
+    "requests": 8,
+    "ttft_p50_ms": 79.6,
+    "tpot_p50_ms": 15.21,
+    "agg_out_tps": 436.5
+  }
+}

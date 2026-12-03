@@ -1,0 +1,31 @@
+{
+  "model": "models/qwen2.5-1.5b-instruct",
+  "n_layers": 28,
+  "base_loss": 1.8457,
+  "most_redundant_by_bi": [
+    25,
+    26,
+    24,
+    15,
+    16
+  ],
+  "most_redundant_by_dloss": [
+    10,
+    12,
+    15,
+    16,
+    11
+  ],
+  "most_redundant_by_kl": [
+    12,
+    16,
+    15,
+    10,
+    14
+  ],
+  "least_redundant_by_kl": [
+    27,
+    1,
+    0
+  ]
+}

@@ -1,0 +1,120 @@
+{"id": "arith-000", "cat": "arith", "correct": true, "pred": "413", "raw": "413", "latency_s": 0.11, "out_tokens": 4, "error": null, "prompt_tokens": 53}
+{"id": "arith-001", "cat": "arith", "correct": true, "pred": "3112", "raw": "311.2", "latency_s": 0.12, "out_tokens": 6, "error": null, "prompt_tokens": 63}
+{"id": "arith-002", "cat": "arith", "correct": false, "pred": "313", "raw": "313", "latency_s": 0.091, "out_tokens": 4, "error": null, "prompt_tokens": 74}
+{"id": "arith-003", "cat": "arith", "correct": true, "pred": "768", "raw": "768", "latency_s": 0.091, "out_tokens": 4, "error": null, "prompt_tokens": 53}
+{"id": "arith-004", "cat": "arith", "correct": true, "pred": "3765", "raw": "376.5", "latency_s": 0.12, "out_tokens": 6, "error": null, "prompt_tokens": 63}
+{"id": "arith-005", "cat": "arith", "correct": false, "pred": "131", "raw": "131", "latency_s": 0.078, "out_tokens": 4, "error": null, "prompt_tokens": 74}
+{"id": "arith-006", "cat": "arith", "correct": true, "pred": "1365", "raw": "1365", "latency_s": 0.104, "out_tokens": 5, "error": null, "prompt_tokens": 53}
+{"id": "arith-007", "cat": "arith", "correct": true, "pred": "3375", "raw": "337.5", "latency_s": 0.127, "out_tokens": 6, "error": null, "prompt_tokens": 63}
+{"id": "arith-008", "cat": "arith", "correct": false, "pred": "280", "raw": "280", "latency_s": 0.093, "out_tokens": 4, "error": null, "prompt_tokens": 75}
+{"id": "arith-009", "cat": "arith", "correct": true, "pred": "882", "raw": "882", "latency_s": 0.092, "out_tokens": 4, "error": null, "prompt_tokens": 53}
+{"id": "arith-010", "cat": "arith", "correct": false, "pred": "423", "raw": "423", "latency_s": 0.09, "out_tokens": 4, "error": null, "prompt_tokens": 63}
+{"id": "arith-011", "cat": "arith", "correct": false, "pred": "242", "raw": "242", "latency_s": 0.092, "out_tokens": 4, "error": null, "prompt_tokens": 74}
+{"id": "arith-012", "cat": "arith", "correct": true, "pred": "1220", "raw": "1220", "latency_s": 0.104, "out_tokens": 5, "error": null, "prompt_tokens": 53}
+{"id": "arith-013", "cat": "arith", "correct": true, "pred": "747", "raw": "747", "latency_s": 0.081, "out_tokens": 4, "error": null, "prompt_tokens": 63}
+{"id": "arith-014", "cat": "arith", "correct": false, "pred": "658", "raw": "658", "latency_s": 0.078, "out_tokens": 4, "error": null, "prompt_tokens": 75}
+{"id": "arith-015", "cat": "arith", "correct": true, "pred": "1002", "raw": "1002", "latency_s": 0.102, "out_tokens": 5, "error": null, "prompt_tokens": 53}
+{"id": "arith-016", "cat": "arith", "correct": true, "pred": "351", "raw": "351", "latency_s": 0.092, "out_tokens": 4, "error": null, "prompt_tokens": 63}
+{"id": "arith-017", "cat": "arith", "correct": false, "pred": "149", "raw": "149", "latency_s": 0.089, "out_tokens": 4, "error": null, "prompt_tokens": 75}
+{"id": "arith-018", "cat": "arith", "correct": true, "pred": "1580", "raw": "1580", "latency_s": 0.105, "out_tokens": 5, "error": null, "prompt_tokens": 53}
+{"id": "arith-019", "cat": "arith", "correct": true, "pred": "7821", "raw": "782.1", "latency_s": 0.128, "out_tokens": 6, "error": null, "prompt_tokens": 63}
+{"id": "arith-020", "cat": "arith", "correct": false, "pred": "246", "raw": "246", "latency_s": 0.093, "out_tokens": 4, "error": null, "prompt_tokens": 75}
+{"id": "arith-021", "cat": "arith", "correct": true, "pred": "468", "raw": "468", "latency_s": 0.089, "out_tokens": 4, "error": null, "prompt_tokens": 53}
+{"id": "arith-022", "cat": "arith", "correct": false, "pred": "200", "raw": "200", "latency_s": 0.091, "out_tokens": 4, "error": null, "prompt_tokens": 63}
+{"id": "arith-023", "cat": "arith", "correct": false, "pred": "130", "raw": "130", "latency_s": 0.091, "out_tokens": 4, "error": null, "prompt_tokens": 74}
+{"id": "arith-024", "cat": "arith", "correct": true, "pred": "496", "raw": "496", "latency_s": 0.089, "out_tokens": 4, "error": null, "prompt_tokens": 53}
+{"id": "arith-025", "cat": "arith", "correct": true, "pred": "5352", "raw": "535.2", "latency_s": 0.121, "out_tokens": 6, "error": null, "prompt_tokens": 63}
+{"id": "arith-026", "cat": "arith", "correct": false, "pred": "135", "raw": "135", "latency_s": 0.08, "out_tokens": 4, "error": null, "prompt_tokens": 75}
+{"id": "arith-027", "cat": "arith", "correct": true, "pred": "1275", "raw": "1275", "latency_s": 0.099, "out_tokens": 5, "error": null, "prompt_tokens": 53}
+{"id": "arith-028", "cat": "arith", "correct": false, "pred": "644", "raw": "644", "latency_s": 0.072, "out_tokens": 4, "error": null, "prompt_tokens": 63}
+{"id": "arith-029", "cat": "arith", "correct": false, "pred": "277", "raw": "277", "latency_s": 0.094, "out_tokens": 4, "error": null, "prompt_tokens": 74}
+{"id": "ctx-000", "cat": "longctx", "correct": true, "pred": "sn61369", "raw": "SN-61369", "latency_s": 0.696, "out_tokens": 8, "error": null, "prompt_tokens": 2627}
+{"id": "ctx-001", "cat": "longctx", "correct": true, "pred": "sn96275", "raw": "SN-96275", "latency_s": 0.663, "out_tokens": 8, "error": null, "prompt_tokens": 2743}
+{"id": "ctx-002", "cat": "longctx", "correct": true, "pred": "sn24671", "raw": "SN-24671", "latency_s": 0.754, "out_tokens": 8, "error": null, "prompt_tokens": 2859}
+{"id": "ctx-003", "cat": "longctx", "correct": true, "pred": "sn13223", "raw": "SN-13223", "latency_s": 0.751, "out_tokens": 8, "error": null, "prompt_tokens": 2976}
+{"id": "ctx-004", "cat": "longctx", "correct": true, "pred": "sn70724", "raw": "SN-70724", "latency_s": 0.805, "out_tokens": 8, "error": null, "prompt_tokens": 3090}
+{"id": "ctx-005", "cat": "longctx", "correct": true, "pred": "sn12813", "raw": "SN-12813", "latency_s": 0.802, "out_tokens": 8, "error": null, "prompt_tokens": 3209}
+{"id": "ctx-006", "cat": "longctx", "correct": true, "pred": "sn42190", "raw": "SN-42190", "latency_s": 0.835, "out_tokens": 8, "error": null, "prompt_tokens": 3323}
+{"id": "ctx-007", "cat": "longctx", "correct": true, "pred": "sn97586", "raw": "SN-97586", "latency_s": 0.841, "out_tokens": 8, "error": null, "prompt_tokens": 3440}
+{"id": "ctx-008", "cat": "longctx", "correct": true, "pred": "sn90795", "raw": "SN-90795", "latency_s": 0.695, "out_tokens": 8, "error": null, "prompt_tokens": 2626}
+{"id": "ctx-009", "cat": "longctx", "correct": true, "pred": "sn16754", "raw": "SN-16754", "latency_s": 0.692, "out_tokens": 8, "error": null, "prompt_tokens": 2743}
+{"id": "ctx-010", "cat": "longctx", "correct": true, "pred": "sn35993", "raw": "SN-35993", "latency_s": 0.745, "out_tokens": 8, "error": null, "prompt_tokens": 2859}
+{"id": "ctx-011", "cat": "longctx", "correct": true, "pred": "sn15860", "raw": "SN-15860", "latency_s": 0.743, "out_tokens": 8, "error": null, "prompt_tokens": 2975}
+{"id": "ctx-012", "cat": "longctx", "correct": true, "pred": "sn84698", "raw": "SN-84698", "latency_s": 0.798, "out_tokens": 8, "error": null, "prompt_tokens": 3092}
+{"id": "ctx-013", "cat": "longctx", "correct": true, "pred": "sn32325", "raw": "SN-32325", "latency_s": 0.803, "out_tokens": 8, "error": null, "prompt_tokens": 3207}
+{"id": "ctx-014", "cat": "longctx", "correct": true, "pred": "sn75927", "raw": "SN-75927", "latency_s": 0.84, "out_tokens": 8, "error": null, "prompt_tokens": 3324}
+{"id": "ctx-015", "cat": "longctx", "correct": true, "pred": "sn88890", "raw": "SN-88890", "latency_s": 0.842, "out_tokens": 8, "error": null, "prompt_tokens": 3439}
+{"id": "ctx-016", "cat": "longctx", "correct": true, "pred": "sn43658", "raw": "SN-43658", "latency_s": 0.696, "out_tokens": 8, "error": null, "prompt_tokens": 2627}
+{"id": "ctx-017", "cat": "longctx", "correct": true, "pred": "sn62893", "raw": "SN-62893", "latency_s": 0.69, "out_tokens": 8, "error": null, "prompt_tokens": 2744}
+{"id": "ctx-018", "cat": "longctx", "correct": true, "pred": "sn76068", "raw": "SN-76068", "latency_s": 0.747, "out_tokens": 8, "error": null, "prompt_tokens": 2860}
+{"id": "ctx-019", "cat": "longctx", "correct": true, "pred": "sn86696", "raw": "SN-86696", "latency_s": 0.755, "out_tokens": 8, "error": null, "prompt_tokens": 2975}
+{"id": "ctx-020", "cat": "longctx", "correct": true, "pred": "sn49866", "raw": "SN-49866", "latency_s": 0.809, "out_tokens": 8, "error": null, "prompt_tokens": 3092}
+{"id": "ctx-021", "cat": "longctx", "correct": true, "pred": "sn36244", "raw": "SN-36244", "latency_s": 0.801, "out_tokens": 8, "error": null, "prompt_tokens": 3207}
+{"id": "ctx-022", "cat": "longctx", "correct": true, "pred": "sn16947", "raw": "SN-16947", "latency_s": 0.838, "out_tokens": 8, "error": null, "prompt_tokens": 3323}
+{"id": "ctx-023", "cat": "longctx", "correct": true, "pred": "sn33191", "raw": "SN-33191", "latency_s": 0.837, "out_tokens": 8, "error": null, "prompt_tokens": 3438}
+{"id": "ctx-024", "cat": "longctx", "correct": true, "pred": "sn46894", "raw": "SN-46894", "latency_s": 0.692, "out_tokens": 8, "error": null, "prompt_tokens": 2627}
+{"id": "ctx-025", "cat": "longctx", "correct": true, "pred": "sn52557", "raw": "SN-52557", "latency_s": 0.69, "out_tokens": 8, "error": null, "prompt_tokens": 2743}
+{"id": "ctx-026", "cat": "longctx", "correct": true, "pred": "sn77294", "raw": "SN-77294", "latency_s": 0.739, "out_tokens": 8, "error": null, "prompt_tokens": 2859}
+{"id": "ctx-027", "cat": "longctx", "correct": true, "pred": "sn25409", "raw": "SN-25409", "latency_s": 0.743, "out_tokens": 8, "error": null, "prompt_tokens": 2975}
+{"id": "ctx-028", "cat": "longctx", "correct": true, "pred": "sn90917", "raw": "SN-90917", "latency_s": 0.803, "out_tokens": 8, "error": null, "prompt_tokens": 3091}
+{"id": "ctx-029", "cat": "longctx", "correct": true, "pred": "sn15792", "raw": "SN-15792", "latency_s": 0.8, "out_tokens": 8, "error": null, "prompt_tokens": 3207}
+{"id": "extract-000", "cat": "extract", "correct": true, "pred": "2193元", "raw": "2193元", "latency_s": 0.131, "out_tokens": 6, "error": null, "prompt_tokens": 92}
+{"id": "extract-001", "cat": "extract", "correct": true, "pred": "6671元", "raw": "6671元", "latency_s": 0.122, "out_tokens": 6, "error": null, "prompt_tokens": 92}
+{"id": "extract-002", "cat": "extract", "correct": true, "pred": "7272元", "raw": "7272元", "latency_s": 0.13, "out_tokens": 6, "error": null, "prompt_tokens": 92}
+{"id": "extract-003", "cat": "extract", "correct": true, "pred": "成都", "raw": "成都", "latency_s": 0.047, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-004", "cat": "extract", "correct": true, "pred": "6608元", "raw": "6608元", "latency_s": 0.154, "out_tokens": 6, "error": null, "prompt_tokens": 92}
+{"id": "extract-005", "cat": "extract", "correct": true, "pred": "南京", "raw": "南京", "latency_s": 0.055, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-006", "cat": "extract", "correct": true, "pred": "合肥", "raw": "合肥", "latency_s": 0.048, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-007", "cat": "extract", "correct": true, "pred": "杭州", "raw": "杭州", "latency_s": 0.057, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-008", "cat": "extract", "correct": true, "pred": "3932元", "raw": "3932元", "latency_s": 0.155, "out_tokens": 6, "error": null, "prompt_tokens": 92}
+{"id": "extract-009", "cat": "extract", "correct": true, "pred": "杭州", "raw": "杭州", "latency_s": 0.054, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-010", "cat": "extract", "correct": true, "pred": "南京", "raw": "南京", "latency_s": 0.047, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-011", "cat": "extract", "correct": true, "pred": "1856元", "raw": "1856元", "latency_s": 0.152, "out_tokens": 6, "error": null, "prompt_tokens": 92}
+{"id": "extract-012", "cat": "extract", "correct": true, "pred": "武汉", "raw": "武汉", "latency_s": 0.054, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-013", "cat": "extract", "correct": true, "pred": "杭州", "raw": "杭州", "latency_s": 0.047, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-014", "cat": "extract", "correct": true, "pred": "合肥", "raw": "合肥", "latency_s": 0.058, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-015", "cat": "extract", "correct": true, "pred": "武汉", "raw": "武汉", "latency_s": 0.062, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-016", "cat": "extract", "correct": true, "pred": "3354元", "raw": "3354元", "latency_s": 0.156, "out_tokens": 6, "error": null, "prompt_tokens": 92}
+{"id": "extract-017", "cat": "extract", "correct": true, "pred": "合肥", "raw": "合肥", "latency_s": 0.055, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-018", "cat": "extract", "correct": true, "pred": "武汉", "raw": "武汉", "latency_s": 0.047, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "extract-019", "cat": "extract", "correct": true, "pred": "杭州", "raw": "杭州", "latency_s": 0.058, "out_tokens": 2, "error": null, "prompt_tokens": 92}
+{"id": "format-000", "cat": "format", "correct": true, "pred": "{\"city\": \"杭州\", \"population_million\": 14.0, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 14.0,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.533, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-001", "cat": "format", "correct": true, "pred": "{\"city\": \"成都\", \"population_million\": 20.0, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 20.0,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.535, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-002", "cat": "format", "correct": true, "pred": "{\"city\": \"武汉\", \"population_million\": 11.2, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 11.2,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.534, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-003", "cat": "format", "correct": true, "pred": "{\"city\": \"武汉\", \"population_million\": 11.7, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 11.7,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.533, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-004", "cat": "format", "correct": true, "pred": "{\"city\": \"南京\", \"population_million\": 12.7, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 12.7,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.531, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-005", "cat": "format", "correct": true, "pred": "{\"city\": \"南京\", \"population_million\": 11.6, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 11.6,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.53, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-006", "cat": "format", "correct": true, "pred": "{\"city\": \"南京\", \"population_million\": 15.5, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 15.5,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.534, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-007", "cat": "format", "correct": true, "pred": "{\"city\": \"南京\", \"population_million\": 18.4, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 18.4,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.535, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-008", "cat": "format", "correct": true, "pred": "{\"city\": \"南京\", \"population_million\": 20.8, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 20.8,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.541, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-009", "cat": "format", "correct": true, "pred": "{\"city\": \"南京\", \"population_million\": 14.7, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 14.7,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.544, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-010", "cat": "format", "correct": true, "pred": "{\"city\": \"南京\", \"population_million\": 12.1, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 12.1,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.555, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-011", "cat": "format", "correct": true, "pred": "{\"city\": \"武汉\", \"population_million\": 17.0, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 17.0,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.544, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-012", "cat": "format", "correct": true, "pred": "{\"city\": \"杭州\", \"population_million\": 13.3, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 13.3,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.544, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-013", "cat": "format", "correct": true, "pred": "{\"city\": \"南京\", \"population_million\": 8.4, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 8.4,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.514, "out_tokens": 34, "error": null, "prompt_tokens": 88}
+{"id": "format-014", "cat": "format", "correct": true, "pred": "{\"city\": \"杭州\", \"population_million\": 10.5, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 10.5,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.532, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-015", "cat": "format", "correct": true, "pred": "{\"city\": \"南京\", \"population_million\": 8.1, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"南京\",\n  \"population_million\": 8.1,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.506, "out_tokens": 34, "error": null, "prompt_tokens": 88}
+{"id": "format-016", "cat": "format", "correct": true, "pred": "{\"city\": \"武汉\", \"population_million\": 14.8, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 14.8,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.529, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-017", "cat": "format", "correct": true, "pred": "{\"city\": \"成都\", \"population_million\": 9.4, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"成都\",\n  \"population_million\": 9.4,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.503, "out_tokens": 34, "error": null, "prompt_tokens": 88}
+{"id": "format-018", "cat": "format", "correct": true, "pred": "{\"city\": \"杭州\", \"population_million\": 11.3, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"杭州\",\n  \"population_million\": 11.3,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.534, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "format-019", "cat": "format", "correct": true, "pred": "{\"city\": \"武汉\", \"population_million\": 20.9, \"is_coastal\": false}", "raw": "```json\n{\n  \"city\": \"武汉\",\n  \"population_million\": 20.9,\n  \"is_coastal\": false\n}\n```", "latency_s": 0.535, "out_tokens": 35, "error": null, "prompt_tokens": 89}
+{"id": "know-000", "cat": "knowledge", "correct": true, "pred": "B", "raw": "B", "latency_s": 0.057, "out_tokens": 2, "error": null, "prompt_tokens": 85}
+{"id": "know-001", "cat": "knowledge", "correct": true, "pred": "B", "raw": "B", "latency_s": 0.066, "out_tokens": 2, "error": null, "prompt_tokens": 94}
+{"id": "know-002", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A/B/C/D", "latency_s": 0.116, "out_tokens": 5, "error": null, "prompt_tokens": 86}
+{"id": "know-003", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A/B/C/D", "latency_s": 0.096, "out_tokens": 5, "error": null, "prompt_tokens": 93}
+{"id": "know-004", "cat": "knowledge", "correct": true, "pred": "B", "raw": "B", "latency_s": 0.077, "out_tokens": 2, "error": null, "prompt_tokens": 91}
+{"id": "know-005", "cat": "knowledge", "correct": true, "pred": "B", "raw": "B/C/D", "latency_s": 0.101, "out_tokens": 4, "error": null, "prompt_tokens": 87}
+{"id": "know-006", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A/B/C/D", "latency_s": 0.129, "out_tokens": 5, "error": null, "prompt_tokens": 87}
+{"id": "know-007", "cat": "knowledge", "correct": true, "pred": "B", "raw": "B/C", "latency_s": 0.068, "out_tokens": 3, "error": null, "prompt_tokens": 88}
+{"id": "know-008", "cat": "knowledge", "correct": false, "pred": "A", "raw": "A/B/C/D", "latency_s": 0.107, "out_tokens": 5, "error": null, "prompt_tokens": 89}
+{"id": "know-009", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A/B/C/D", "latency_s": 0.11, "out_tokens": 5, "error": null, "prompt_tokens": 82}
+{"id": "know-010", "cat": "knowledge", "correct": true, "pred": "B", "raw": "B", "latency_s": 0.057, "out_tokens": 2, "error": null, "prompt_tokens": 82}
+{"id": "know-011", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A/B/C/D", "latency_s": 0.116, "out_tokens": 5, "error": null, "prompt_tokens": 89}
+{"id": "know-012", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A/B/C/D", "latency_s": 0.102, "out_tokens": 5, "error": null, "prompt_tokens": 95}
+{"id": "know-013", "cat": "knowledge", "correct": true, "pred": "B", "raw": "B/C/D", "latency_s": 0.114, "out_tokens": 4, "error": null, "prompt_tokens": 97}
+{"id": "know-014", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A", "latency_s": 0.059, "out_tokens": 2, "error": null, "prompt_tokens": 81}
+{"id": "know-015", "cat": "knowledge", "correct": true, "pred": "B", "raw": "B", "latency_s": 0.072, "out_tokens": 2, "error": null, "prompt_tokens": 79}
+{"id": "know-016", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A", "latency_s": 0.063, "out_tokens": 2, "error": null, "prompt_tokens": 94}
+{"id": "know-017", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A", "latency_s": 0.061, "out_tokens": 2, "error": null, "prompt_tokens": 89}
+{"id": "know-018", "cat": "knowledge", "correct": true, "pred": "A", "raw": "A/B/C/D", "latency_s": 0.116, "out_tokens": 5, "error": null, "prompt_tokens": 97}
+{"id": "know-019", "cat": "knowledge", "correct": true, "pred": "B", "raw": "B", "latency_s": 0.055, "out_tokens": 2, "error": null, "prompt_tokens": 91}

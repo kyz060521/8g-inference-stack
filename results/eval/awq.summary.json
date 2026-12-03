@@ -1,0 +1,49 @@
+{
+  "tag": "awq",
+  "model": "qwen25-15b-awq",
+  "backend": "openai",
+  "n": 120,
+  "accuracy": 0.8666666666666667,
+  "by_category": {
+    "arith": {
+      "n": 30,
+      "accuracy": 0.5333333333333333
+    },
+    "extract": {
+      "n": 20,
+      "accuracy": 1.0
+    },
+    "format": {
+      "n": 20,
+      "accuracy": 1.0
+    },
+    "knowledge": {
+      "n": 20,
+      "accuracy": 0.9
+    },
+    "longctx": {
+      "n": 30,
+      "accuracy": 1.0
+    }
+  },
+  "failed": [
+    "arith-002",
+    "arith-005",
+    "arith-008",
+    "arith-010",
+    "arith-011",
+    "arith-013",
+    "arith-014",
+    "arith-017",
+    "arith-019",
+    "arith-020",
+    "arith-023",
+    "arith-022",
+    "arith-026",
+    "arith-029",
+    "know-008",
+    "know-019"
+  ],
+  "mean_latency_s": 0.2899583333333334,
+  "generated_at": "2026-11-17T14:36:50"
+}

@@ -1,0 +1,111 @@
+{
+  "v1_c1_tps": 154.5,
+  "v1_c8_tps": 809.3,
+  "v1_c1_ttft_ms": 16.7,
+  "v1_c8_ttft_ms": 39.5,
+  "v2_c1_tps": 154.5,
+  "v2_c8_tps": 830.0,
+  "v2_c1_ttft_ms": 19.0,
+  "v2_c8_ttft_ms": 36.7,
+  "serving_protocol": "forced 64 tokens (ignore_eos), max-model-len 4096, gpu-mem-util 0.85, 5 reps median, clock 2640 MHz",
+  "base15_acc": 0.9,
+  "drop12_acc": 0.8833,
+  "width_raw_acc": 0.7083,
+  "width_rec_acc": 0.8333,
+  "vocab2k_acc": 0.0833,
+  "vocab40k_acc": 0.1167,
+  "vocab40k_rec_acc": 0.2583,
+  "iter1_acc": 0.8083,
+  "iter2_acc": 0.325,
+  "v2_240_acc": 0.8583,
+  "v1_240_acc": 0.8208,
+  "v1_dev_selected_acc": 0.7917,
+  "base_05_acc": 0.7083,
+  "teacher15_acc": 0.8292,
+  "base_system_prompt_acc": 0.7625,
+  "ood_base_acc": 0.45,
+  "ood_v2_acc": 0.5333,
+  "openloop": {
+    "32": {
+      "p95_ms": 39.2,
+      "achieved": 29.37,
+      "failed": 0,
+      "slo": true
+    },
+    "48": {
+      "p95_ms": 38232.4,
+      "achieved": 11.22,
+      "failed": 0,
+      "slo": false
+    },
+    "64": {
+      "p95_ms": 45185.1,
+      "achieved": 10.95,
+      "failed": 215,
+      "slo": false
+    },
+    "96": {
+      "p95_ms": 175291.4,
+      "achieved": 2.39,
+      "failed": 934,
+      "slo": false
+    }
+  },
+  "openloop_gateway": {
+    "32": {
+      "p95_ms": 315.9,
+      "achieved": 30.17,
+      "failed": 11,
+      "429": 11,
+      "ok": 454,
+      "slo": true
+    },
+    "48": {
+      "p95_ms": 188.4,
+      "achieved": 46.48,
+      "failed": 16,
+      "429": 16,
+      "ok": 700,
+      "slo": true
+    },
+    "64": {
+      "p95_ms": 183.5,
+      "achieved": 55.98,
+      "failed": 87,
+      "429": 87,
+      "ok": 847,
+      "slo": true
+    }
+  },
+  "ceval": {
+    "base_0.5b": 0.2941,
+    "v1_1.5b_teacher": 0.3456,
+    "v2_7b_teacher": 0.3529,
+    "teacher_1.5b": 0.4412
+  },
+  "ceval_n": 136,
+  "spec": {
+    "awq_k3": {
+      "c1": 112.0,
+      "c4": 292.2,
+      "c8": 453.5
+    },
+    "awq_base": {
+      "c1": 139.1,
+      "c4": 440.3,
+      "c8": 716.9
+    },
+    "fp16_k3": {
+      "c1": 86.6,
+      "c4": 262.8,
+      "c8": 422.9
+    },
+    "fp16_base": {
+      "c1": 67.9,
+      "c4": 237.4,
+      "c8": 415.9
+    }
+  },
+  "triton_slowdown_max": 0.290788013318535,
+  "triton_speedup_naive_min": 1.19
+}

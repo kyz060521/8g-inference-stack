@@ -1,0 +1,45 @@
+{
+  "tag": "q4km",
+  "model": "qwen25-15b-q4km",
+  "backend": "ollama",
+  "n": 120,
+  "accuracy": 0.9,
+  "by_category": {
+    "arith": {
+      "n": 30,
+      "accuracy": 0.6333333333333333
+    },
+    "extract": {
+      "n": 20,
+      "accuracy": 1.0
+    },
+    "format": {
+      "n": 20,
+      "accuracy": 1.0
+    },
+    "knowledge": {
+      "n": 20,
+      "accuracy": 0.95
+    },
+    "longctx": {
+      "n": 30,
+      "accuracy": 1.0
+    }
+  },
+  "failed": [
+    "arith-002",
+    "arith-005",
+    "arith-008",
+    "arith-011",
+    "arith-014",
+    "arith-017",
+    "arith-020",
+    "arith-023",
+    "arith-026",
+    "arith-028",
+    "arith-029",
+    "know-008"
+  ],
+  "mean_latency_s": 0.3111083333333333,
+  "generated_at": "2026-11-17T13:28:16"
+}

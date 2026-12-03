@@ -1,0 +1,11 @@
+{
+  "name": "sweep_np16_ctx2048",
+  "backend": "ollama",
+  "repeat": 2,
+  "quant": "Q4_K_M",
+  "server": {"name": "np16c2k", "port": 11552, "env": {"OLLAMA_NUM_PARALLEL": "16"}},
+  "cells": [
+    {"model": "qwen25-7b-q4km", "input_tokens": 512, "output_tokens": 128, "concurrency": 1,  "n_requests": 4,  "warmup": 1, "num_ctx": 2048},
+    {"model": "qwen25-7b-q4km", "input_tokens": 512, "output_tokens": 128, "concurrency": 16, "n_requests": 32, "warmup": 2, "num_ctx": 2048}
+  ]
+}

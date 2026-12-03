@@ -1,0 +1,11 @@
+{
+  "name": "ablate_parallel4",
+  "backend": "ollama",
+  "repeat": 2,
+  "quant": "Q4_K_M",
+  "server": {"name": "p4", "port": 11511, "env": {"OLLAMA_NUM_PARALLEL": "4"}},
+  "cells": [
+    {"model": "qwen25-7b-q4km", "input_tokens": 128, "output_tokens": 128, "concurrency": 1, "n_requests": 6, "warmup": 2, "num_ctx": 4096},
+    {"model": "qwen25-7b-q4km", "input_tokens": 512, "output_tokens": 128, "concurrency": 4, "n_requests": 12, "warmup": 2, "num_ctx": 4096}
+  ]
+}

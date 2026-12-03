@@ -1,0 +1,61 @@
+groups:
+  - name: llm-serving-slo
+    rules:
+      - record: llm:ttft_p95:5m
+        expr: histogram_quantile(0.95, sum(rate(llm_ttft_seconds_bucket[5m])) by (le))
+
+      - record: llm:itl_p95:5m
+        expr: histogram_quantile(0.95, sum(rate(llm_itl_seconds_bucket[5m])) by (le))
+
+      - record: llm:req_per_s:5m
+        expr: sum(rate(llm_requests_total{status="ok"}[5m]))
+
+      - record: llm:error_ratio:5m
+        expr: |
+          sum(rate(llm_requests_total{status=~"error|upstream_error|rejected"}[5m]))
+          /
+          clamp_min(sum(rate(llm_requests_total[5m])), 1e-9)
+
+      - alert: TTFTBudgetBurn
+        expr: llm:ttft_p95:5m > 1.0
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "TTFT p95 above 1s for 2 minutes"
+          description: "p95 TTFT is {{ $value | humanizeDuration }}; check prefill size, queue depth and GPU clocks."
+
+      - alert: QueueSaturated
+        expr: llm_queue_depth > 8
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Admission queue is backing up"
+          description: "Queue depth {{ $value }}: concurrency limit is below offered load or upstream is slow."
+
+      - alert: ErrorBudgetBurn
+        expr: llm:error_ratio:5m > 0.05
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "More than 5% of requests failing"
+          description: "Error ratio {{ $value | humanizePercentage }} over 5 minutes."
+
+      - alert: UpstreamErrors
+        expr: increase(llm_upstream_errors_total[5m]) > 10
+        labels:
+          severity: critical
+        annotations:
+          summary: "Upstream inference engine failing"
+          description: "{{ $value }} upstream errors in 5 minutes ({{ $labels.kind }})."
+
+      - alert: NoTrafficButInflight
+        expr: llm_inflight_requests > 0 and llm:req_per_s:5m == 0
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Requests stuck in flight with no completions"
+          description: "Possible hung upstream connection; check request timeout."

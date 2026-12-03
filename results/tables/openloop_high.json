@@ -1,0 +1,75 @@
+{
+  "model": "qwen25-0.5b-distill-v1",
+  "slo_ms": 500.0,
+  "duration_s": 15.0,
+  "levels": [
+    {
+      "qps_target": 32.0,
+      "issued": 465,
+      "ok": 465,
+      "failed": 0,
+      "codes": {
+        "200": 465
+      },
+      "ttft_p50_ms": 25.5,
+      "ttft_p95_ms": 39.2,
+      "ttft_max_ms": 634.9,
+      "wall_s": 15.8,
+      "achieved_qps": 29.37,
+      "slo_ms": 500.0,
+      "slo_met": true
+    },
+    {
+      "qps_target": 48.0,
+      "issued": 716,
+      "ok": 716,
+      "failed": 0,
+      "codes": {
+        "200": 716
+      },
+      "ttft_p50_ms": 12191.6,
+      "ttft_p95_ms": 38232.4,
+      "ttft_max_ms": 41354.4,
+      "wall_s": 63.8,
+      "achieved_qps": 11.22,
+      "slo_ms": 500.0,
+      "slo_met": false
+    },
+    {
+      "qps_target": 64.0,
+      "issued": 934,
+      "ok": 719,
+      "failed": 215,
+      "codes": {
+        "200": 719,
+        "PoolTimeout": 215
+      },
+      "ttft_p50_ms": 21837.1,
+      "ttft_p95_ms": 45185.1,
+      "ttft_max_ms": 48138.2,
+      "wall_s": 65.7,
+      "achieved_qps": 10.95,
+      "slo_ms": 500.0,
+      "slo_met": false
+    },
+    {
+      "qps_target": 96.0,
+      "issued": 1442,
+      "ok": 508,
+      "failed": 934,
+      "codes": {
+        "200": 508,
+        "PoolTimeout": 934
+      },
+      "ttft_p50_ms": 1009.0,
+      "ttft_p95_ms": 175291.4,
+      "ttft_max_ms": 177025.9,
+      "wall_s": 212.8,
+      "achieved_qps": 2.39,
+      "slo_ms": 500.0,
+      "slo_met": false
+    }
+  ],
+  "max_qps_meeting_slo": 32.0,
+  "goodput_at_operating_point": 29.37
+}

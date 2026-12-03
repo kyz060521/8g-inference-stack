@@ -1,0 +1,11 @@
+{
+  "name": "prefix_cache",
+  "backend": "ollama",
+  "repeat": 2,
+  "quant": "Q4_K_M",
+  "server": {"name": "pfx", "port": 11558, "env": {"OLLAMA_NUM_PARALLEL": "4"}},
+  "cells": [
+    {"model": "qwen25-7b-q4km", "input_tokens": 512, "output_tokens": 128, "concurrency": 4, "n_requests": 8, "warmup": 1, "num_ctx": 4096, "mode": "unique", "tag": "no-shared-prefix"},
+    {"model": "qwen25-7b-q4km", "input_tokens": 512, "output_tokens": 128, "concurrency": 4, "n_requests": 8, "warmup": 1, "num_ctx": 4096, "mode": "shared", "tag": "shared-prefix-480"}
+  ]
+}

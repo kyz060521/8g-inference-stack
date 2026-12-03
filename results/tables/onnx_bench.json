@@ -1,0 +1,14 @@
+{
+  "fp32": {
+    "prompt_tokens": 20,
+    "ttft_ms": 34.7,
+    "decode_tps": 16.09,
+    "size_gb": 2.54
+  },
+  "int8": {
+    "prompt_tokens": 20,
+    "ttft_ms": 16.1,
+    "decode_tps": 43.46,
+    "size_gb": 0.65
+  }
+}

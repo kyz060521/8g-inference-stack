@@ -1,0 +1,14 @@
+global:
+  scrape_interval: 2s
+  evaluation_interval: 2s
+
+rule_files:
+  - /etc/prometheus/alerts.yml
+
+scrape_configs:
+  # The gateway runs natively on Windows (port 8000); containers reach it through
+  # the host gateway. This is the "bring your own process" mode used for the live
+  # verification; deploy/docker-compose.yml is the all-in-container variant.
+  - job_name: llm-gateway
+    static_configs:
+      - targets: ["host.docker.internal:8000"]

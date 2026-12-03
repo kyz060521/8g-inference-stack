@@ -1,0 +1,35 @@
+{
+  "15b": {
+    "n_seeds": 3,
+    "acc_mean": 67.57,
+    "acc_sd": 0.46,
+    "acc_min": 67.3,
+    "acc_max": 68.1,
+    "arith_mean": 76.22,
+    "longctx_mean": 98.5,
+    "longctx_sd": 0.0,
+    "format_mean": 0.0
+  },
+  "7b": {
+    "n_seeds": 3,
+    "acc_mean": 67.2,
+    "acc_sd": 0.44,
+    "acc_min": 66.7,
+    "acc_max": 67.5,
+    "arith_mean": 75.11,
+    "longctx_mean": 98.33,
+    "longctx_sd": 0.29,
+    "format_mean": 0.0
+  },
+  "gold": {
+    "n_seeds": 3,
+    "acc_mean": 67.3,
+    "acc_sd": 2.04,
+    "acc_min": 65.0,
+    "acc_max": 68.9,
+    "arith_mean": 79.45,
+    "longctx_mean": 92.33,
+    "longctx_sd": 7.15,
+    "format_mean": 0.0
+  }
+}
