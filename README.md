@@ -1,3 +1,21 @@
+# 8G 推理栈 · 单卡 8 GB 上的 LLM 推理服务：基线、瓶颈与可复现优化
+
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/kyz060521/8g-inference-stack?style=social)](https://github.com/kyz060521/8g-inference-stack)
+
+在 RTX 4060 Laptop（8 GB）上把 Qwen2.5 跑起来、量化到 4-bit、调并发与 KV cache，
+用配对评测证明精度不掉点。**所有数字都标注来源，代码与报告可复现。**
+
+- 仓库：https://github.com/kyz060521/8g-inference-stack
+- 模型权重（不含在本仓库）：https://modelscope.cn/models/kyz210506/qwen25-0.5b-distill-v1
+
+```bash
+git clone git@github.com:kyz060521/8g-inference-stack.git
+cd 8g-inference-stack && pip install -r requirements.txt
+```
+
+---
+
 ## 交付物
 
 **`release/qwen25-0.5b-distill-v1`** —— 一个可直接部署的模型包（0.94 GB）：
@@ -11,7 +29,7 @@
 
 ---
 
-# 8G 推理栈 · 单卡 8 GB 上的 LLM 推理服务：基线、瓶颈与可复现优化
+## 项目概述
 
 > 一个可复现、可回归的推理部署案例：在 RTX 4060 Laptop（8 GB）上，用 Ollama/llama.cpp 与
 > vLLM 双引擎测量 Qwen2.5 的 TTFT / TPOT / 吞吐 / 显存，定位瓶颈，做可复现优化，
