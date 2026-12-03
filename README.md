@@ -1,6 +1,7 @@
 # 8G 推理栈 · 单卡 8 GB 上的 LLM 推理服务：基线、瓶颈与可复现优化
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![CI](https://github.com/kyz060521/8g-inference-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/kyz060521/8g-inference-stack/actions/workflows/ci.yml)
 [![GitHub stars](https://img.shields.io/github/stars/kyz060521/8g-inference-stack?style=social)](https://github.com/kyz060521/8g-inference-stack)
 
 在 RTX 4060 Laptop（8 GB）上把 Qwen2.5 跑起来、量化到 4-bit、调并发与 KV cache，
