@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: repo self-check (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Syntax / JSON / encoding / path self-check
+        run: python scripts/check_repo.py
+
+      - name: Install declared dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Import smoke test (dependency-light modules only)
+        run: |
+          python -c "import ast,pathlib; [ast.parse(p.read_text(encoding='utf-8')) for p in pathlib.Path('serve').rglob('*.py')]; print('serve AST ok')"
+          python -c "import prometheus_client, httpx, tokenizers, numpy, fastapi; print('deps import ok')"
+
+      - name: Figures and tables present
+        run: |
+          python -c "import pathlib,sys; f=list(pathlib.Path('results/figures').glob('*.png')); t=list(pathlib.Path('results/tables').glob('*.csv')); print(f'figures={len(f)} tables={len(t)}'); sys.exit(0 if f and t else 1)"
