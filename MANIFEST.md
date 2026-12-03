@@ -1,6 +1,6 @@
 ## 0. 交付物（release）
 
-`D:\dsh-llm-portfolio\release\qwen25-0.5b-distill-v1`（0.94 GB）
+`release/qwen25-0.5b-distill-v1`（0.94 GB，权重需从 ModelScope 下载）
 
 一个可直接部署的模型包，不只是实验记录：
 
@@ -94,9 +94,7 @@ python -m bench.onnx_bench --model out/onnx/qwen2.5-0.5b --int8 out/onnx/qwen2.5
 
 ## 6. 位置说明
 
-- **主副本（全部产物）**：`D:\dsh-llm-portfolio`（9886 文件 / 74.59 GB）
-- **工作副本**：项目根目录（环境变量 `DSH_ROOT`）
-  - 只保留代码 / 报告 / 结果 / 文档，约 0.4 GB
-  - `models`、`out`、`ollama_models` 为 NTFS junction（目录联接），指向 `D:\dsh-llm-portfolio\*`
-  - 因此往 `models/` 写新模型，物理上落在 D 盘
-- 运行环境用 C 盘的 `.venv`；D 盘那份 `.venv` 是拷贝，绝对路径已失效，不要用
+- **仓库**：本仓库只包含代码 / 报告 / 结果 / 文档，约 11.7 MB
+- **模型权重**：不随仓库分发。下载后放到 `release/qwen25-0.5b-distill-v1/` 或自行用 `models/` 指路
+- **原始 trace 与 C-Eval 子集**：本地保留，不进 Git；C-Eval 用 `scripts/fetch_ceval.py` 运行时下载
+- **运行环境**：新建虚拟环境，勿复用旧路径下的 `.venv`

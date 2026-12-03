@@ -19,12 +19,9 @@ from safetensors import safe_open
 import os
 
 ROOT = Path(__file__).resolve().parents[1]
-if os.name == "nt":
-    _REL = Path(r"D:\dsh-llm-portfolio\release\qwen25-0.5b-distill-v1\model")
-    _BUN = Path(r"D:\dsh-llm-portfolio\review-bundle")
-else:  # WSL
-    _REL = Path("./release/qwen25-0.5b-distill-v1/model")
-    _BUN = Path("./review-bundle")
+# 路径全部相对仓库根目录，可用环境变量覆盖
+_REL = Path(os.environ.get("DSH_RELEASE_DIR", ROOT / "release" / "qwen25-0.5b-distill-v1" / "model"))
+_BUN = Path(os.environ.get("DSH_BUNDLE_DIR", ROOT / "review-bundle"))
 MODEL = _REL
 OUT_JSON = _BUN / "model_fingerprint.json"
 OUT_MD = _BUN / "10-模型权重清单.md"

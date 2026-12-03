@@ -3,7 +3,7 @@ time=2026-11-17T13:18:47.568+08:00 level=INFO source=runner.go:60 msg="discoveri
 time=2026-11-17T13:18:53.104+08:00 level=INFO source=runner.go:405 msg="dropping integrated GPU; to enable, set OLLAMA_IGPU_ENABLE=1" id=0 library=Vulkan compute=0.0 name=Vulkan0 description="Intel(R) Iris(R) Xe Graphics" pci_id=""
 time=2026-11-17T13:18:54.144+08:00 level=INFO source=types.go:32 msg="inference compute" id=0 filter_id=0 library=CUDA compute=8.9 name=CUDA0 description="NVIDIA GeForce RTX 4060 Laptop GPU" libdirs=ollama,cuda_v12 driver=12.7 pci_id=0000:01:00.0 type=discrete total="8.0 GiB" available="6.9 GiB"
 time=2026-11-17T13:18:54.144+08:00 level=INFO source=routes.go:2563 msg="vram-based default context" total_vram="8.0 GiB" default_num_ctx=4096
-time=2026-11-17T13:18:55.916+08:00 level=INFO source=llama_server.go:457 msg="starting llama-server" cmd="C:\\Users\\lenovo\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model .\\ollama_models\\blobs\\sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730 --port 62202 --host 127.0.0.1 --no-webui --offline -c 16384 -np 4 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+time=2026-11-17T13:18:55.916+08:00 level=INFO source=llama_server.go:457 msg="starting llama-server" cmd="<OLLAMA_LIB>\llama-server.exe --model .\\ollama_models\\blobs\\sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730 --port 62202 --host 127.0.0.1 --no-webui --offline -c 16384 -np 4 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
 time=2026-11-17T13:18:55.941+08:00 level=INFO source=sched.go:665 msg="gpu memory" id=0 library=CUDA available="6.5 GiB" free="6.9 GiB" minimum="457.0 MiB" overhead="0 B"
   Device 0: NVIDIA GeForce RTX 4060 Laptop GPU, compute capability 8.9, VMM: yes, VRAM: 8187 MiB
 cmn  common_param:   - CUDA0   : NVIDIA GeForce RTX 4060 Laptop GPU (8187 MiB, 7099 MiB free)
@@ -29,7 +29,7 @@ slot   load_model: id  1 | task -1 | new slot, n_ctx = 4096
 slot   load_model: id  2 | task -1 | new slot, n_ctx = 4096
 slot   load_model: id  3 | task -1 | new slot, n_ctx = 4096
 slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 30
-time=2026-11-17T13:19:01.636+08:00 level=INFO source=llama_server.go:457 msg="starting llama-server" cmd="C:\\Users\\lenovo\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model .\\ollama_models\\blobs\\sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730 --port 59372 --host 127.0.0.1 --no-webui --offline -c 16384 -np 4 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+time=2026-11-17T13:19:01.636+08:00 level=INFO source=llama_server.go:457 msg="starting llama-server" cmd="<OLLAMA_LIB>\llama-server.exe --model .\\ollama_models\\blobs\\sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730 --port 59372 --host 127.0.0.1 --no-webui --offline -c 16384 -np 4 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
 time=2026-11-17T13:19:01.662+08:00 level=INFO source=sched.go:665 msg="gpu memory" id=0 library=CUDA available="6.5 GiB" free="6.9 GiB" minimum="457.0 MiB" overhead="0 B"
   Device 0: NVIDIA GeForce RTX 4060 Laptop GPU, compute capability 8.9, VMM: yes, VRAM: 8187 MiB
 cmn  common_param:   - CUDA0   : NVIDIA GeForce RTX 4060 Laptop GPU (8187 MiB, 7099 MiB free)
@@ -62,7 +62,7 @@ slot   operator(): id  0 | task 292 | new prompt, n_ctx_slot = 4096, n_keep = 4,
 slot   operator(): id  0 | task 421 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 127
 slot   operator(): id  0 | task 550 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 127
 slot   operator(): id  0 | task 679 | new prompt, n_ctx_slot = 4096, n_keep = 4, task.n_tokens = 127
-time=2026-11-17T13:19:23.727+08:00 level=INFO source=llama_server.go:457 msg="starting llama-server" cmd="C:\\Users\\lenovo\\AppData\\Local\\Programs\\Ollama\\lib\\ollama\\llama-server.exe --model .\\ollama_models\\blobs\\sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730 --port 49777 --host 127.0.0.1 --no-webui --offline -c 16384 -np 4 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
+time=2026-11-17T13:19:23.727+08:00 level=INFO source=llama_server.go:457 msg="starting llama-server" cmd="<OLLAMA_LIB>\llama-server.exe --model .\\ollama_models\\blobs\\sha256-2bada8a7450677000f678be90653b85d364de7db25eb5ea54136ada5f3933730 --port 49777 --host 127.0.0.1 --no-webui --offline -c 16384 -np 4 --log-verbosity 4 --no-log-prefix --no-log-timestamps --load-mode none --flash-attn auto -b 512 -ub 512 --context-shift --keep 4"
 time=2026-11-17T13:19:23.765+08:00 level=INFO source=sched.go:665 msg="gpu memory" id=0 library=CUDA available="6.5 GiB" free="6.9 GiB" minimum="457.0 MiB" overhead="0 B"
   Device 0: NVIDIA GeForce RTX 4060 Laptop GPU, compute capability 8.9, VMM: yes, VRAM: 8187 MiB
 cmn  common_param:   - CUDA0   : NVIDIA GeForce RTX 4060 Laptop GPU (8187 MiB, 7099 MiB free)

@@ -1,4 +1,4 @@
-﻿# ---- environments & heavy artifacts (not part of the deliverable) ----
+# ---- environments & heavy artifacts (not part of the deliverable) ----
 .venv/
 venv/
 models/
