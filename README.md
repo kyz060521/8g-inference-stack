@@ -405,7 +405,7 @@ python -m bench.backends.vllm_runner --plan bench/plans/vllm_15b.json
 | 模型 | 说明 | 链接 |
 |---|---|---|
 | `qwen25-0.5b-distill-v1` | 1.5B 教师 · logit KD · 同源 240 题 82.1% | https://modelscope.cn/models/kyz210506/qwen25-0.5b-distill-v1 |
-| `qwen25-0.5b-distill-v2-7b` | 7B 教师 · 序列级 KD · 同源 240 题 85.8% | 见 `release/qwen25-0.5b-distill-v2-7b/MODEL_CARD.md` |
+| `qwen25-0.5b-distill-v2-7b` | 7B 教师 · 序列级 KD · 同源 240 题 85.8% | https://modelscope.cn/models/kyz210506/qwen25-0.5b-distill-v2-7b |
 
 下载后可用 `SHA256SUMS.txt` 校验：
 
