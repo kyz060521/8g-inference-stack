@@ -1,4 +1,4 @@
-﻿{
+{
   "source": "./models/qwen2.5-1.5b-instruct",
   "steps": [
     {

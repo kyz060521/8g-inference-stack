@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "vllm_15b_gguf",
   "engine": "vllm",
   "backend": "openai",

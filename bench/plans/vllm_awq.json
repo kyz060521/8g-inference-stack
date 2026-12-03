@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "vllm_awq",
   "engine": "vllm",
   "backend": "openai",

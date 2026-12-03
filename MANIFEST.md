@@ -1,4 +1,4 @@
-﻿## 0. 交付物（release）
+## 0. 交付物（release）
 
 `D:\dsh-llm-portfolio\release\qwen25-0.5b-distill-v1`（0.94 GB）
 

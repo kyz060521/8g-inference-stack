@@ -1,4 +1,4 @@
-﻿"""Speculative decoding benchmark: does the distilled 0.5B pay for itself as a draft?
+"""Speculative decoding benchmark: does the distilled 0.5B pay for itself as a draft?
 
 Design:
   target  = Qwen2.5-1.5B-Instruct-AWQ   (1.1 GB)

@@ -1,4 +1,4 @@
-﻿{
+{
   "model": "./models/qwen2.5-1.5b-instruct",
   "params_b": 1.544,
   "weights_gb": 3.087,

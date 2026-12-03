@@ -1,4 +1,4 @@
-﻿# Qwen2.5-0.5B-Instruct · Distill v1
+# Qwen2.5-0.5B-Instruct · Distill v1
 
 用 1.5B 教师蒸馏出的 0.5B 指令模型，面向**格式密集 / 结构化抽取**类推理服务。
 942 MiB（≈0.99 GB）、单卡 8 GB 可服务、vLLM 实测 8 并发 **809 tok/s**（强制 64 token，5 次中位数）。

@@ -1,4 +1,4 @@
-﻿"""Produce a complete, verifiable fingerprint of the release model.
+"""Produce a complete, verifiable fingerprint of the release model.
 
 The weights themselves (942 MB) cannot be pasted into a chat, but their full
 identity can: every tensor's name, shape, dtype and summary statistics, plus the

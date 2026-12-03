@@ -1,4 +1,4 @@
-﻿# Qwen2.5-0.5B-Instruct · Distill v2（7B 教师）
+# Qwen2.5-0.5B-Instruct · Distill v2（7B 教师）
 
 用 **Qwen2.5-7B（Q4_K_M）** 作教师蒸馏出的 0.5B 指令模型。
 240 题 **85.8%**，比 v1（1.5B 教师）高 3.7pp，**反超 1.5B 教师本体（82.9%）**。

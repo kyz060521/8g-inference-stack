@@ -1,4 +1,4 @@
-﻿# HELP python_gc_objects_collected_total Objects collected during gc
+# HELP python_gc_objects_collected_total Objects collected during gc
 # TYPE python_gc_objects_collected_total counter
 python_gc_objects_collected_total{generation="0"} 1557.0
 python_gc_objects_collected_total{generation="1"} 381.0

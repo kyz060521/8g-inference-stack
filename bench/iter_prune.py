@@ -1,4 +1,4 @@
-﻿"""Iterative (greedy) layer pruning with re-scoring after every deletion.
+"""Iterative (greedy) layer pruning with re-scoring after every deletion.
 
 Why iterative: the 1.5B experiment showed L12 and L16 are each "safe" alone
 (88.3% / 85.0%), but deleting both together dropped to 85.0% -- layers interact,

@@ -1,4 +1,4 @@
-﻿"""Re-run C-Eval with the protocol that reproduces the published ballpark.
+"""Re-run C-Eval with the protocol that reproduces the published ballpark.
 
 bench/ceval_scoring showed the chat template was costing ~15pp: 33.3% (chat) vs
 48.3% (raw completion) for the base model, against a published ~50% for

@@ -1,4 +1,4 @@
-﻿{
+{
   "artifact": "qwen25-0.5b-distill-v1",
   "quality": {
     "dataset": "eval_cn_240 (240 items, greedy, temperature=0)",

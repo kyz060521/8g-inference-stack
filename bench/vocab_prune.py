@@ -1,4 +1,4 @@
-﻿"""Vocabulary pruning for the 0.5B distilled model.
+"""Vocabulary pruning for the 0.5B distilled model.
 
 Why this is the best-value pruning for a 0.5B model:
   embedding is 151936 x 896 x 2 bytes = 272 MB, i.e. ~29% of the 942 MiB weights.

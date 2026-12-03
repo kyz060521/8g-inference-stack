@@ -1,4 +1,4 @@
-﻿"""Evaluate a model with vLLM's in-process LLM API (no HTTP / no ZMQ).
+"""Evaluate a model with vLLM's in-process LLM API (no HTTP / no ZMQ).
 
 The OpenAI server cannot start in this WSL box (`ZMQError: Operation not
 supported` when the engine subprocess spins up), so this path loads the engine

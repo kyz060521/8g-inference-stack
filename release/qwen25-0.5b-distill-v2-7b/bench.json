@@ -1,4 +1,4 @@
-﻿{
+{
   "artifact": "qwen25-0.5b-distill-v2-7b",
   "teacher": "Qwen2.5-7B Q4_K_M (Ollama)",
   "method": "sequence-level KD (CE on teacher answers, no logits)",

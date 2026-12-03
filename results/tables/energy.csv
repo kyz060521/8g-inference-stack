@@ -1,4 +1,4 @@
-﻿config,model,quant,concurrency,agg_output_tps,power_mean_w,tokens_per_joule,wh_per_1k_tokens
+config,model,quant,concurrency,agg_output_tps,power_mean_w,tokens_per_joule,wh_per_1k_tokens
 7B Q4_K_M 基线,qwen25-7b-q4km,Q4_K_M,1,50.7,92.8,0.5463,0.508
 7B Q4_K_M 基线,qwen25-7b-q4km,Q4_K_M,1,47.17,93.4,0.505,0.55
 7B Q4_K_M 基线,qwen25-7b-q4km,Q4_K_M,2,48.13,95.1,0.5061,0.549

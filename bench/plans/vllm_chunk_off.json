@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "vllm_chunk_off",
   "engine": "vllm",
   "backend": "openai",

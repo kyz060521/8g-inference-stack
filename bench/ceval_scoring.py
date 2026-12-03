@@ -1,4 +1,4 @@
-﻿"""C-Eval scoring sanity check: three protocols, compared on the same subset.
+"""C-Eval scoring sanity check: three protocols, compared on the same subset.
 
 The first C-Eval attempt gave the 0.5B base 29.4% -- barely above the 25% chance
 line -- while the published C-Eval for Qwen2.5-0.5B is much higher. That smells

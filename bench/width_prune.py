@@ -1,4 +1,4 @@
-﻿"""Width pruning of the MLP intermediate dimension (Qwen2.5-1.5B).
+"""Width pruning of the MLP intermediate dimension (Qwen2.5-1.5B).
 
 Why width instead of depth: each decoder layer is ~2/3 MLP, and the MLP's
 `intermediate_size` (8960) is where the redundancy lives. Removing one whole

@@ -1,4 +1,4 @@
-﻿"""C-Eval with 5-shot prompting, two scoring protocols, for comparison.
+"""C-Eval with 5-shot prompting, two scoring protocols, for comparison.
 
 Our 136-item run used 0-shot, which understates absolute scores (published C-Eval
 numbers are 5-shot). lm-eval-harness is the reference implementation, but installing

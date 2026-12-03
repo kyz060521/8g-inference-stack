@@ -1,4 +1,4 @@
-﻿# qwen25-0.5b-distill-v1
+# qwen25-0.5b-distill-v1
 
 用 1.5B 教师蒸馏出的 0.5B 指令模型。942 MiB（≈0.99 GB），8 GB 单卡可服务，8 并发 809 tok/s。
 

@@ -1,4 +1,4 @@
-﻿engine,model,quant,concurrency,ttft_p50_ms,tpot_p50_ms,agg_output_tps,vram_peak_mib
+engine,model,quant,concurrency,ttft_p50_ms,tpot_p50_ms,agg_output_tps,vram_peak_mib
 vLLM 0.6.6 (PagedAttention),qwen25-15b-fp16,FP16,1,74.65,14.28,67.505,5877.0
 vLLM 0.6.6 (PagedAttention),qwen25-15b-fp16,FP16,4,169.89999999999998,15.795000000000002,219.14,5919.0
 Ollama 0.40 (llama.cpp),qwen25-15b-q8,Q8_0,1,90.1,8.219999999999999,112.66,3086.0

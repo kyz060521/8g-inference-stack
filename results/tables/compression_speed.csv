@@ -1,4 +1,4 @@
-﻿tag,layers,weights_gb,decode_ms_per_step,decode_tps,decode_gbps,clocks_power_temp
+tag,layers,weights_gb,decode_ms_per_step,decode_tps,decode_gbps,clocks_power_temp
 base-L28,28,3.087,24.962,40.1,123.7,"2640 MHz, 35.13 W, 59"
 prune-L27,27,2.994,23.745,42.1,126.1,"2640 MHz, 33.03 W, 57"
 prune-L26,26,2.9,26.087,38.3,111.2,"2640 MHz, 31.39 W, 58"

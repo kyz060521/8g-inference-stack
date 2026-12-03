@@ -1,4 +1,4 @@
-﻿"""Public benchmark (C-Eval) to check that distillation did not destroy general ability.
+"""Public benchmark (C-Eval) to check that distillation did not destroy general ability.
 
 Why C-Eval: our 120/240-item sets are self-built and share a generator with the
 training data, so a reviewer can rightly ask "is 85.8% real or template memory?".

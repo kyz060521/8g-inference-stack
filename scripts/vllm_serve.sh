@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # Launch vLLM inside WSL2 (Ubuntu 22.04) against the Windows workspace model dir.
 # Run from Windows:  wsl -d vllm -- bash /mnt/c/.../scripts/vllm_serve.sh
 set -euo pipefail
